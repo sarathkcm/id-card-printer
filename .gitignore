@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+client/dist/
+coverage/
+.vite/
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
+
+# Editor / tooling / OS
+.openchamber/
+.DS_Store
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.crt
+*.sig
+id_rsa*
+.npmrc
+.netrc
+.aws/
+.tauri/
+secrets/
