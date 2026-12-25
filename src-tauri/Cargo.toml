@@ -1,6 +1,6 @@
 [package]
 name = "id-card-printer"
-version = "1.0.2"
+version = "1.0.3"
 description = "Print scanned ID cards and documents at exact physical dimensions"
 authors = ["Sarath KCM"]
 license = "MIT"

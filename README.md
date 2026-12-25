@@ -25,7 +25,7 @@ The tools I found for this were random browser-based tools, and I did not want t
 - Arranges front and back on A4, US Letter or A3. Drag sides to exact positions, auto-arrange them, spread them over several pages, and switch on cut guides that stay out of the printout.
 - Prints at 100%, or exports a PDF at the same exact dimensions.
 - Works offline and ships without a bundled browser. The desktop app uses the system webview (WKWebView, WebView2 or WebKitGTK), so the download is about 13 MB.
-- Has a **Help & about** panel behind the Help button in the header: a recap of the steps, the 100% print tip, privacy facts, the version and licence. A small "Made with ♥ by Sarath KCM, with OpenCode and deepseek-v4.1 flash." sits in the footer bar.
+- Has a **Help & about** panel behind the Help button in the header: a recap of the steps, the 100% print tip, privacy facts, the version, the licence and the "Made with ♥ by Sarath KCM, with OpenCode and deepseek-v4.1 flash." credit.
 
 ## Screenshots
 
