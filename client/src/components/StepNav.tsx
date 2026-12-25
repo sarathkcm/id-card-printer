@@ -31,11 +31,11 @@ export function StepNav({ hideBack }: { hideBack?: boolean }) {
         </button>
       )}
       <div className="flex-1 flex items-center justify-center min-w-0 px-2">
-        <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-slate-400 whitespace-nowrap">
+        <span className="hidden md:inline-flex items-center gap-1 text-[11px] text-slate-400 whitespace-nowrap">
           Made with
           <Heart className="w-3 h-3 text-rose-500 fill-current" aria-hidden="true" />
           <span className="sr-only">love</span>
-          by Sarath KCM
+          by Sarath KCM, with OpenCode and deepseek-v4.1 flash.
         </span>
       </div>
       <button

@@ -440,12 +440,14 @@
                 </span>
               </a>
               <p class="dl-alt">
-                Prefer an MSI package?
-                <a href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Windows-x64.msi">Download the .msi</a>
+                Portable version (no install, just run it):
+                <a href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Windows-x64-portable.exe">download the portable .exe</a>
+                · <a href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Windows-x64.msi">.msi package</a>
               </p>
               <details class="install">
                 <summary>First launch notes</summary>
                 <p>Run the .exe and follow the setup. The installer is not code-signed yet, so SmartScreen may say “Windows protected your PC”. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+                <p>The portable .exe needs no installation: put it in any folder and run it. It needs the Microsoft WebView2 runtime, which is part of Windows 11 and current Windows 10. SmartScreen may warn in the same way.</p>
               </details>
             </article>
 
@@ -523,6 +525,10 @@
               <p>106<!-- count:countries --> countries and regions, with 262<!-- count:documents --> documents in all. When you first open the app it asks for your region, and the dropdown above the document list switches it at any time. If yours is missing, type its size as a custom size and save it as a template. The catalogue is a set of JSON files in the repository, so a missing document is easy to add too (the README explains how).</p>
             </details>
             <details>
+              <summary>Is there a portable version?</summary>
+              <p>Yes, for Windows: download the portable .exe from the Windows card above, put it in any folder and run it. It needs the WebView2 runtime, which comes with Windows 11 and up-to-date Windows 10. Saved templates, the language and the region stay on that PC.</p>
+            </details>
+            <details>
               <summary>Is there a phone app?</summary>
               <p>No. ID Card Printer is a desktop app for macOS, Windows and Linux.</p>
             </details>
@@ -575,7 +581,7 @@ npm run desktop:dev  <span class="c"># desktop window (needs Rust)</span></code>
           <a href="https://github.com/sarathkcm/id-card-printer/issues">Report an issue</a>
           <a href="https://github.com/sarathkcm/id-card-printer#readme">README</a>
         </nav>
-        <p class="footer-small">Built by <a href="https://github.com/sarathkcm">Sarath KCM</a>. Free and open source under the <a href="https://github.com/sarathkcm/id-card-printer/blob/main/LICENSE">MIT License</a>. This page uses no cookies, analytics or third-party scripts.</p>
+        <p class="footer-small">Made with <span class="heart" aria-hidden="true">♥</span><span class="sr-only">love</span> by <a href="https://github.com/sarathkcm">Sarath KCM</a>, with OpenCode and deepseek-v4.1 flash. Free and open source under the <a href="https://github.com/sarathkcm/id-card-printer/blob/main/LICENSE">MIT License</a>. This page uses no cookies, analytics or third-party scripts.</p>
       </div>
     </footer>
 

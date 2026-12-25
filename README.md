@@ -25,7 +25,7 @@ The tools I found for this were random browser-based tools, and I did not want t
 - Arranges front and back on A4, US Letter or A3. Drag sides to exact positions, auto-arrange them, spread them over several pages, and switch on cut guides that stay out of the printout.
 - Prints at 100%, or exports a PDF at the same exact dimensions.
 - Works offline and ships without a bundled browser. The desktop app uses the system webview (WKWebView, WebView2 or WebKitGTK), so the download is about 13 MB.
-- Has a **Help & about** panel behind the Help button in the header: a recap of the steps, the 100% print tip, privacy facts, the version and licence. A small "Made with ♥ by Sarath KCM" sits in the footer bar.
+- Has a **Help & about** panel behind the Help button in the header: a recap of the steps, the 100% print tip, privacy facts, the version and licence. A small "Made with ♥ by Sarath KCM, with OpenCode and deepseek-v4.1 flash." sits in the footer bar.
 
 ## Screenshots
 
@@ -122,13 +122,13 @@ Download the installer for your system from the [website](https://sarathkcm.gith
 | System | Download | Also available |
 |---|---|---|
 | macOS 14+ (Apple silicon and Intel) | `ID-Card-Printer-macOS-universal.dmg` | |
-| Windows 10/11, 64-bit | `ID-Card-Printer-Windows-x64-setup.exe` | `ID-Card-Printer-Windows-x64.msi` |
+| Windows 10/11, 64-bit | `ID-Card-Printer-Windows-x64-setup.exe` | `ID-Card-Printer-Windows-x64.msi`, `ID-Card-Printer-Windows-x64-portable.exe` |
 | Linux, x86_64 | `ID-Card-Printer-Linux-x86_64.AppImage` | `ID-Card-Printer-Linux-x86_64.deb` |
 
 The builds are not signed with a developer certificate yet:
 
 - macOS: on macOS 14, right-click the app and choose **Open**. On macOS 15 or later, open **System Settings → Privacy & Security** and click **Open Anyway**.
-- Windows: SmartScreen may warn about an unrecognised app. Click **More info**, then **Run anyway**.
+- Windows: SmartScreen may warn about an unrecognised app. Click **More info**, then **Run anyway**. The portable `.exe` needs no installation: run it from any folder. It needs the WebView2 runtime, which is part of Windows 11 and current Windows 10; saved settings stay on that PC.
 - Linux: make the AppImage executable (`chmod +x`) before running it. The app needs WebKitGTK 4.1; on Ubuntu 24.04 the AppImage also needs `libfuse2`, which the .deb package avoids.
 
 Each release includes `SHA256SUMS-*.txt` files next to the installers.
@@ -185,7 +185,7 @@ The macOS build targets **macOS 14+**, which provides the WebKit features used b
 ### CI and releases
 
 - `.github/workflows/ci.yml` runs the catalogue check, the typecheck and the production build on pushes to `main` and on pull requests.
-- `.github/workflows/build-desktop.yml` builds the desktop apps on a `v*` tag or from **Actions → Build desktop apps → Run workflow**. On a tag it also publishes a GitHub Release. `scripts/collect-installers.mjs` renames the installers so they carry no version (`ID-Card-Printer-macOS-universal.dmg` and so on) and writes `SHA256SUMS-<platform>.txt`. The website's `releases/latest/download/...` links rely on those names; keep both in sync.
+- `.github/workflows/build-desktop.yml` builds the desktop apps on a `v*` tag or from **Actions → Build desktop apps → Run workflow**. On a tag it also publishes a GitHub Release. `scripts/collect-installers.mjs` renames the installers so they carry no version (`ID-Card-Printer-macOS-universal.dmg` and so on) and writes `SHA256SUMS-<platform>.txt`. On Windows it also publishes the plain release executable as the portable build, `ID-Card-Printer-Windows-x64-portable.exe`. The website's `releases/latest/download/...` links rely on those names; keep both in sync.
 
 ### Website
 
@@ -228,3 +228,7 @@ src-tauri/        Tauri desktop shell, permissions and icons
 ## License
 
 [MIT](LICENSE) © Sarath KCM
+
+## Credits
+
+Made with ♥ by Sarath KCM, with OpenCode and deepseek-v4.1 flash.

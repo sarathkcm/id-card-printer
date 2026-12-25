@@ -63,11 +63,11 @@ function HelpContent() {
       </Section>
 
       <section className="border-t border-slate-200 pt-4">
-        <p className="flex items-center gap-1.5 text-slate-700">
-          Made with
-          <Heart className="w-3.5 h-3.5 text-rose-500 fill-current" aria-hidden="true" />
-          <span className="sr-only">love</span>
-          by <strong className="font-semibold">Sarath KCM</strong>
+        <p className="text-slate-700">
+          Made with{" "}
+          <Heart className="inline-block w-3.5 h-3.5 align-[-0.2em] text-rose-500 fill-current" aria-hidden="true" />
+          <span className="sr-only">love</span> by <strong className="font-semibold">Sarath KCM</strong>, with OpenCode
+          and deepseek-v4.1 flash.
         </p>
         <p className="text-xs text-slate-500 mt-1">Version {__APP_VERSION__} · MIT License</p>
         <p className="text-xs text-slate-500 mt-0.5">
