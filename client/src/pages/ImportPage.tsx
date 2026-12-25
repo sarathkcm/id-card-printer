@@ -1,15 +1,43 @@
 import { useCallback, useRef, useState } from "react";
 import { useApp } from "../store";
-import { pdfToImages } from "../lib/pdf-import";
-import { Upload, Image as ImageIcon, AlertTriangle, Loader2, Trash2 } from "lucide-react";
+import { pdfToImages, PdfOpenError } from "../lib/pdf-import";
+import type { PasswordRequester } from "../lib/pdf-import";
+import { promptPassword } from "../components/Dialogs";
+import { Upload, Image as ImageIcon, AlertTriangle, Loader2, Trash2, Globe } from "lucide-react";
 import { StepNav } from "../components/StepNav";
+import { COUNTRY_OPTIONS, countryName, loadLanguagePreference, uiText } from "../catalogue";
+
+/** Password rules of the PDFs people most often import, matched by file name. */
+function passwordHintFor(fileName: string): string | undefined {
+  const name = fileName.toLowerCase();
+  if (name.includes("aadhaar") || name.includes("adhar")) {
+    return "For an e-Aadhaar PDF, the password is the first four letters of the name in capitals, followed by the year of birth.";
+  }
+  if (/\bpan\b|pan[\s_-]?card/.test(name)) {
+    return "For an e-PAN PDF, the password is the date of birth in DDMMYYYY format.";
+  }
+  return undefined;
+}
 
 export function ImportPage() {
-  const { actions, layout } = useApp();
+  const { actions, layout, region } = useApp();
   const [processing, setProcessing] = useState(false);
   const [errors, setErrors] = useState<string[]>([]);
   const [dragging, setDragging] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  // Region names follow the language picked in the document picker, if any.
+  const lang = loadLanguagePreference();
+
+  const requestPassword = useCallback<PasswordRequester>(
+    ({ fileName, verify }) =>
+      promptPassword({
+        title: "Password required",
+        body: `${fileName} is password-protected. Enter its password to open it. It is used on this device only and is never saved.`,
+        hint: passwordHintFor(fileName),
+        verify,
+      }),
+    []
+  );
 
   const handleFiles = useCallback(
     async (files: FileList | File[]) => {
@@ -40,7 +68,7 @@ export function ImportPage() {
             });
           } else if (file.type === "application/pdf" || /\.pdf$/i.test(file.name)) {
             try {
-              const pages = await pdfToImages(file);
+              const pages = await pdfToImages(file, { requestPassword });
               pages.forEach((p, i) => {
                 actions.addSide({
                   label: `${file.name.replace(/\.[^/.]+$/, "")} p${i + 1}`,
@@ -62,7 +90,10 @@ export function ImportPage() {
                   },
                 });
               });
-            } catch {
+            } catch (err) {
+              // Cancelling the password prompt just skips that file.
+              if (err instanceof PdfOpenError && err.reason === "cancelled") continue;
+              console.error("Could not read PDF", file.name, err);
               setErrors((prev) => [...prev, `Could not read PDF: ${file.name}`]);
             }
           } else {
@@ -73,7 +104,7 @@ export function ImportPage() {
         setProcessing(false);
       }
     },
-    [actions]
+    [actions, requestPassword]
   );
 
   const handleDrop = useCallback(
@@ -105,6 +136,42 @@ export function ImportPage() {
           }}
         />
         <div className="relative z-10 max-w-3xl mx-auto w-full text-center flex-1 flex flex-col">
+          {region === null && (
+            <div className="mb-6 text-left bg-white border border-indigo-200 rounded-2xl p-4 shadow-sm">
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0">
+                  <Globe className="w-5 h-5" />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <label htmlFor="import-region" className="block text-sm font-semibold text-slate-900">
+                    Which country or region are you in?
+                  </label>
+                  <p className="text-xs text-slate-500 mt-0.5 mb-2">
+                    We'll show that region's ID cards, driving licences and passports in the document list. You can
+                    change it at any time.
+                  </p>
+                  <select
+                    id="import-region"
+                    value=""
+                    onChange={(e) => e.target.value && actions.setRegion(e.target.value)}
+                    className="w-full h-9 text-sm border border-slate-300 rounded-lg bg-white px-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  >
+                    <option value="" disabled>
+                      Choose a country or region…
+                    </option>
+                    {COUNTRY_OPTIONS.map((c) => (
+                      <option key={c.code} value={c.code} lang={lang}>
+                        {countryName(c.code, lang)}
+                      </option>
+                    ))}
+                    <option value="all" lang={lang}>
+                      {uiText("allCountries", lang)}
+                    </option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          )}
           <div className="flex items-center justify-center gap-2 mb-4">
             <div className="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center">
               <ImageIcon className="w-6 h-6 text-indigo-600" />
@@ -115,6 +182,30 @@ export function ImportPage() {
             Import photos, scans or PDFs of your ID documents, then print them at{" "}
             <strong>exact physical dimensions</strong>.
           </p>
+
+          {region !== null && (
+            <div className="mb-5 flex flex-wrap items-center justify-center gap-2 text-xs text-slate-500">
+              <Globe className="w-3.5 h-3.5 text-slate-400" aria-hidden="true" />
+              <label htmlFor="import-region" className="font-medium text-slate-600">
+                Country or region
+              </label>
+              <select
+                id="import-region"
+                value={region}
+                onChange={(e) => actions.setRegion(e.target.value)}
+                className="h-7 text-xs border border-slate-300 rounded-lg bg-white px-1.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              >
+                <option value="all" lang={lang}>
+                  {uiText("allCountries", lang)}
+                </option>
+                {COUNTRY_OPTIONS.map((c) => (
+                  <option key={c.code} value={c.code} lang={lang}>
+                    {countryName(c.code, lang)}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
 
           <div
             onClick={() => fileInputRef.current?.click()}
@@ -156,7 +247,7 @@ export function ImportPage() {
                 <span className="text-sm font-medium text-slate-700">
                   Click to select images or PDFs
                 </span>
-                <span className="text-xs text-slate-500">JPG, PNG, PDF — drag &amp; drop supported</span>
+                <span className="text-xs text-slate-500">JPG, PNG or PDF. Password-protected PDFs are supported.</span>
               </div>
             )}
           </div>

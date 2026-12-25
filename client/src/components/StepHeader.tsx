@@ -1,6 +1,7 @@
 import { useApp } from "../store";
 import type { AppState } from "../types";
 import { RotateCcw } from "lucide-react";
+import { confirmDialog } from "./Dialogs";
 
 const STEPS: { id: AppState["step"]; label: string }[] = [
   { id: "import", label: "Import" },
@@ -15,9 +16,15 @@ export function StepHeader() {
   const idx = STEPS.findIndex((s) => s.id === step);
   const hasSides = layout.sides.length > 0;
 
-  const startFresh = () => {
-    if (hasSides && !window.confirm("Start a new document? Imported sides and the current layout will be cleared.")) {
-      return;
+  const startFresh = async () => {
+    if (hasSides) {
+      const confirmed = await confirmDialog({
+        title: "Start a new document?",
+        body: "Imported sides and the current layout will be cleared.",
+        confirmLabel: "Start over",
+        danger: true,
+      });
+      if (!confirmed) return;
     }
     actions.resetAll();
   };

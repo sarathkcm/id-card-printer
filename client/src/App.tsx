@@ -8,6 +8,7 @@ import { PreviewPage } from "./pages/PreviewPage";
 import { PrintPage } from "./pages/PrintPage";
 import { PrintSheets } from "./components/PrintSheets";
 import { AutoProcessSides } from "./components/AutoProcessSides";
+import { DialogHost } from "./components/Dialogs";
 import { registerSW } from "./lib/sw-register";
 
 function PrintStyleInjector() {
@@ -80,6 +81,7 @@ export default function App() {
       </div>
       <PrintSheets />
       <AutoProcessSides />
+      <DialogHost />
     </AppProvider>
   );
 }

@@ -23,7 +23,7 @@
       }
     ],
     "security": {
-      "csp": null
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; form-action 'self'"
     }
   },
   "bundle": {
@@ -32,6 +32,7 @@
     "category": "Productivity",
     "shortDescription": "Print ID documents at exact physical dimensions",
     "longDescription": "Offline desktop app to crop, arrange and print scanned ID documents at their exact physical size.",
+    "homepage": "https://sarathkcm.github.io/id-card-printer/",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

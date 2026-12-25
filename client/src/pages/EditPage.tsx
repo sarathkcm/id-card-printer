@@ -1,6 +1,9 @@
 import { useCallback, useEffect } from "react";
 import { useApp, resolveDocSize } from "../store";
+import { CUSTOM_PRESET } from "../presets";
 import { CanvasEditor } from "../components/CanvasEditor";
+import { MmInput } from "../components/MmInput";
+import { MAX_SIZE_MM, MIN_SIZE_MM } from "../lib/templates";
 import { ArrowLeft, Wand, RotateCw, ImageOff } from "lucide-react";
 import { StepNav } from "../components/StepNav";
 import type { SideEdit } from "../types";
@@ -189,63 +192,33 @@ export function EditPage() {
                 </button>
               </div>
             </div>
-            <label className="flex items-center gap-2 cursor-pointer select-none text-xs text-slate-600">
-              <input
-                type="checkbox"
-                checked={layout.useCustom}
-                onChange={(e) =>
-                  actions.setLayout(
-                    e.target.checked
-                      ? {
-                          useCustom: true,
-                          customSizeMM: layout.useCustom
-                            ? layout.customSizeMM
-                            : (layout.preset?.sizeMM ?? { w: 85.6, h: 53.98 }),
-                        }
-                      : { useCustom: false }
-                  )
-                }
-                className="rounded"
-              />
-              Custom dimensions
-            </label>
-            {layout.useCustom && (
+            {layout.preset?.id === CUSTOM_PRESET.id ? (
               <div className="mt-2 grid grid-cols-2 gap-2">
-                <label className="text-[10px] text-slate-500">
-                  Width (mm)
-                  <input
-                    type="number"
-                    step="0.1"
-                    value={layout.customSizeMM.w}
-                    onChange={(e) =>
-                      actions.setLayout({
-                        customSizeMM: {
-                          ...layout.customSizeMM,
-                          w: Math.max(1, Number(e.target.value) || 1),
-                        },
-                      })
-                    }
-                    className="mt-1 w-full h-7 text-[11px] border border-slate-300 rounded px-1.5 bg-white"
-                  />
-                </label>
-                <label className="text-[10px] text-slate-500">
-                  Height (mm)
-                  <input
-                    type="number"
-                    step="0.1"
-                    value={layout.customSizeMM.h}
-                    onChange={(e) =>
-                      actions.setLayout({
-                        customSizeMM: {
-                          ...layout.customSizeMM,
-                          h: Math.max(1, Number(e.target.value) || 1),
-                        },
-                      })
-                    }
-                    className="mt-1 w-full h-7 text-[11px] border border-slate-300 rounded px-1.5 bg-white"
-                  />
-                </label>
+                <MmInput
+                  label="Width (mm)"
+                  value={layout.customSizeMM.w}
+                  min={MIN_SIZE_MM}
+                  max={MAX_SIZE_MM}
+                  onCommit={(w) => actions.setLayout({ customSizeMM: { ...layout.customSizeMM, w } })}
+                />
+                <MmInput
+                  label="Height (mm)"
+                  value={layout.customSizeMM.h}
+                  min={MIN_SIZE_MM}
+                  max={MAX_SIZE_MM}
+                  onCommit={(h) => actions.setLayout({ customSizeMM: { ...layout.customSizeMM, h } })}
+                />
+                <p className="col-span-2 text-[10px] text-slate-400">Custom size. Saved templates live in the size list on the Layout step.</p>
               </div>
+            ) : (
+              <button
+                type="button"
+                onClick={() => actions.setPreset(CUSTOM_PRESET, { ...docSize })}
+                className="mt-1 w-full px-2 py-1.5 text-[11px] border border-slate-300 rounded bg-white hover:bg-slate-50 text-slate-600"
+                title="Type your own width and height instead of the preset size"
+              >
+                Use custom dimensions
+              </button>
             )}
           </div>
 

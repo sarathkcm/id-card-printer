@@ -2,6 +2,7 @@ import { useApp } from "../store";
 import { PrintPreview } from "../components/PrintPreview";
 import { ArrowLeft } from "lucide-react";
 import { StepNav } from "../components/StepNav";
+import { messageDialog } from "../components/Dialogs";
 import { printDocument } from "../lib/print";
 
 export function PreviewPage() {
@@ -17,7 +18,7 @@ export function PreviewPage() {
       await exportPDF(layout, "document-print.pdf");
     } catch (err) {
       console.error("PDF export failed", err);
-      alert("Could not export the PDF. Please try again.");
+      await messageDialog({ title: "Could not export the PDF", body: "Please try again." });
     }
   };
 

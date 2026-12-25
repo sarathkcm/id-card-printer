@@ -5,7 +5,7 @@ import { PagePicker } from "../components/PagePicker";
 import { LayoutComposer } from "../components/LayoutComposer";
 import { ArrowLeft, Wand2 } from "lucide-react";
 import { StepNav } from "../components/StepNav";
-import type { DocPreset } from "../types";
+import type { DocPreset, SizeMM } from "../types";
 
 export function LayoutPage() {
   const { layout, actions } = useApp();
@@ -43,7 +43,7 @@ export function LayoutPage() {
               <ArrowLeft className="w-3 h-3" /> Back
             </button>
           </div>
-          <PresetPicker onSelect={(p: DocPreset) => actions.setPreset(p)} />
+          <PresetPicker onSelect={(p: DocPreset, customSizeMM?: SizeMM) => actions.setPreset(p, customSizeMM)} />
           <PagePicker />
         </div>
 

@@ -1,0 +1,3539 @@
+[
+  {
+    "id": "in-aadhaar",
+    "country": "IN",
+    "kind": "national_id",
+    "name": "Aadhaar Card",
+    "nativeName": "Aadhaar Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 1,
+    "names": {
+      "hi": "आधार कार्ड",
+      "bn": "আধার কার্ড",
+      "ta": "ஆதார் அட்டை",
+      "te": "ఆధార్ కార్డు",
+      "mr": "आधार कार्ड",
+      "gu": "આધાર કાર્ડ",
+      "kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ml": "ആധാർ കാർഡ്",
+      "pa": "ਆਧਾਰ ਕਾਰਡ",
+      "ur": "آدھار کارڈ",
+      "ar": "بطاقة آدهار",
+      "es": "Tarjeta Aadhaar",
+      "fr": "Carte Aadhaar",
+      "de": "Aadhaar-Karte",
+      "pt": "Cartão Aadhaar",
+      "it": "Carta Aadhaar",
+      "nl": "Aadhaarkaart",
+      "ru": "Карта Aadhaar",
+      "zh-Hans": "Aadhaar 卡",
+      "ja": "Aadhaarカード",
+      "ko": "Aadhaar 카드",
+      "id": "Kartu Aadhaar",
+      "tr": "Aadhaar Kartı"
+    }
+  },
+  {
+    "id": "in-pan",
+    "country": "IN",
+    "kind": "tax_card",
+    "name": "PAN Card",
+    "nativeName": "PAN Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 2,
+    "names": {
+      "hi": "पैन कार्ड",
+      "bn": "প্যান কার্ড",
+      "ta": "பான் கார்டு",
+      "te": "పాన్ కార్డు",
+      "mr": "पॅन कार्ड",
+      "gu": "પાન કાર્ડ",
+      "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್",
+      "ml": "പാൻ കാർഡ്",
+      "pa": "ਪੈਨ ਕਾਰਡ",
+      "ur": "پین کارڈ",
+      "ar": "بطاقة PAN",
+      "es": "Tarjeta PAN",
+      "fr": "Carte PAN",
+      "de": "PAN-Karte",
+      "pt": "Cartão PAN",
+      "it": "Carta PAN",
+      "nl": "PAN-kaart",
+      "ru": "Карта PAN",
+      "zh-Hans": "PAN 卡",
+      "ja": "PANカード",
+      "ko": "PAN 카드",
+      "id": "Kartu PAN",
+      "tr": "PAN Kartı"
+    }
+  },
+  {
+    "id": "in-voter-id",
+    "country": "IN",
+    "kind": "voter_id",
+    "name": "Voter ID / EPIC Card",
+    "nativeName": "Voter ID / EPIC Card",
+    "sizeMM": {
+      "w": 53.98,
+      "h": 85.6
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 3,
+    "names": {
+      "hi": "मतदाता पहचान पत्र / EPIC कार्ड",
+      "bn": "ভোটার আইডি / EPIC কার্ড",
+      "ta": "வாக்காளர் அடையாள அட்டை / EPIC அட்டை",
+      "te": "ఓటరు గుర్తింపు కార్డు / EPIC కార్డు",
+      "mr": "मतदार ओळखपत्र / EPIC कार्ड",
+      "gu": "મતદાર ઓળખકાર્ડ / EPIC કાર્ડ",
+      "kn": "ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ / EPIC ಕಾರ್ಡ್",
+      "ml": "വോട്ടർ തിരിച്ചറിയൽ കാർഡ് / EPIC കാർഡ്",
+      "pa": "ਵੋਟਰ ਪਛਾਣ ਪੱਤਰ / EPIC ਕਾਰਡ",
+      "ur": "ووٹر شناختی کارڈ / EPIC کارڈ",
+      "ar": "بطاقة الناخب / بطاقة EPIC",
+      "es": "Credencial de votante / Tarjeta EPIC",
+      "fr": "Carte d'électeur / Carte EPIC",
+      "de": "Wählerausweis / EPIC-Karte",
+      "pt": "Cartão de eleitor / Cartão EPIC",
+      "it": "Tessera elettorale / Carta EPIC",
+      "nl": "Kiezerspas / EPIC-kaart",
+      "ru": "Карта избирателя / EPIC",
+      "zh-Hans": "选民证 / EPIC 卡",
+      "ja": "有権者ID / EPICカード",
+      "ko": "유권자 신분증 / EPIC 카드",
+      "id": "Kartu Pemilih / Kartu EPIC",
+      "tr": "Seçmen Kimlik Kartı / EPIC Kartı"
+    }
+  },
+  {
+    "id": "in-driving-licence",
+    "country": "IN",
+    "kind": "driving_licence",
+    "name": "Driving Licence (Smart Card)",
+    "nativeName": "Driving Licence",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 4,
+    "names": {
+      "hi": "ड्राइविंग लाइसेंस (स्मार्ट कार्ड)",
+      "bn": "ড্রাইভিং লাইসেন্স (স্মার্ট কার্ড)",
+      "ta": "ஓட்டுநர் உரிமம் (ஸ்மார்ட் அட்டை)",
+      "te": "డ్రైవింగ్ లైసెన్స్ (స్మార్ట్ కార్డు)",
+      "mr": "ड्रायव्हिंग लायसन्स (स्मार्ट कार्ड)",
+      "gu": "ડ્રાઇવિંગ લાઇસન્સ (સ્માર્ટ કાર્ડ)",
+      "kn": "ಡ್ರೈವಿಂಗ್ ಲೈಸೆನ್ಸ್ (ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್)",
+      "ml": "ഡ്രൈവിംഗ് ലൈസൻസ് (സ്മാർട്ട് കാർഡ്)",
+      "pa": "ਡਰਾਈਵਿੰਗ ਲਾਇਸੈਂਸ (ਸਮਾਰਟ ਕਾਰਡ)",
+      "ur": "ڈرائیونگ لائسنس (سمارٹ کارڈ)",
+      "ar": "رخصة القيادة (بطاقة ذكية)",
+      "es": "Permiso de conducir (tarjeta inteligente)",
+      "fr": "Permis de conduire (carte à puce)",
+      "de": "Führerschein (Chipkarte)",
+      "pt": "Carta de condução (cartão inteligente)",
+      "it": "Patente di guida (smart card)",
+      "nl": "Rijbewijs (smartcard)",
+      "ru": "Водительские права (смарт-карта)",
+      "zh-Hans": "驾驶证（智能卡）",
+      "ja": "運転免許証（スマートカード）",
+      "ko": "운전면허증(스마트 카드)",
+      "id": "Surat Izin Mengemudi (Kartu Pintar)",
+      "tr": "Sürücü Belgesi (Akıllı Kart)"
+    }
+  },
+  {
+    "id": "in-passport",
+    "country": "IN",
+    "kind": "passport_page",
+    "name": "Passport (Details Page)",
+    "nativeName": "Passport",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "featured": true,
+    "rank": 5,
+    "names": {
+      "hi": "पासपोर्ट (विवरण पृष्ठ)",
+      "bn": "পাসপোর্ট (তথ্য পাতা)",
+      "ta": "கடவுச்சீட்டு (விவரப் பக்கம்)",
+      "te": "పాస్‌పోర్ట్ (వివరాల పేజీ)",
+      "mr": "पासपोर्ट (तपशील पृष्ठ)",
+      "gu": "પાસપોર્ટ (વિગત પૃષ્ઠ)",
+      "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ (ವಿವರಗಳ ಪುಟ)",
+      "ml": "പാസ്‌പോർട്ട് (വിവര പേജ്)",
+      "pa": "ਪਾਸਪੋਰਟ (ਵੇਰਵਾ ਪੰਨਾ)",
+      "ur": "پاسپورٹ (تفصیلات صفحہ)",
+      "ar": "جواز السفر (صفحة البيانات)",
+      "es": "Pasaporte (página de datos)",
+      "fr": "Passeport (page de données)",
+      "de": "Reisepass (Datenseite)",
+      "pt": "Passaporte (página de dados)",
+      "it": "Passaporto (pagina dei dati)",
+      "nl": "Paspoort (gegevenspagina)",
+      "ru": "Паспорт (страница данных)",
+      "zh-Hans": "护照（资料页）",
+      "ja": "パスポート（身分事項ページ）",
+      "ko": "여권(정보 페이지)",
+      "id": "Paspor (Halaman Data)",
+      "tr": "Pasaport (Bilgi Sayfası)"
+    }
+  },
+  {
+    "id": "in-ayushman",
+    "country": "IN",
+    "kind": "health_card",
+    "name": "Ayushman Bharat / ABHA Card",
+    "nativeName": "Ayushman Bharat / ABHA Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 6,
+    "names": {
+      "hi": "आयुष्मान भारत / ABHA कार्ड",
+      "bn": "আয়ুষ্মান ভারত / ABHA কার্ড",
+      "ta": "ஆயுஷ்மான் பாரத் / ABHA அட்டை",
+      "te": "ఆయుష్మాన్ భారత్ / ABHA కార్డు",
+      "mr": "आयुष्मान भारत / ABHA कार्ड",
+      "gu": "આયુષ્માન ભારત / ABHA કાર્ડ",
+      "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ / ABHA ಕಾರ್ಡ್",
+      "ml": "ആയുഷ്മാൻ ഭാരത് / ABHA കാർഡ്",
+      "pa": "ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ / ABHA ਕਾਰਡ",
+      "ur": "آیوشمان بھارت / ABHA کارڈ",
+      "ar": "بطاقة Ayushman Bharat / ABHA",
+      "es": "Tarjeta Ayushman Bharat / ABHA",
+      "fr": "Carte Ayushman Bharat / ABHA",
+      "de": "Ayushman Bharat / ABHA-Karte",
+      "pt": "Cartão Ayushman Bharat / ABHA",
+      "it": "Carta Ayushman Bharat / ABHA",
+      "nl": "Ayushman Bharat / ABHA-kaart",
+      "ru": "Карта Ayushman Bharat / ABHA",
+      "zh-Hans": "Ayushman Bharat / ABHA 卡",
+      "ja": "Ayushman Bharat / ABHAカード",
+      "ko": "Ayushman Bharat / ABHA 카드",
+      "id": "Kartu Ayushman Bharat / ABHA",
+      "tr": "Ayushman Bharat / ABHA Kartı"
+    }
+  },
+  {
+    "id": "in-ration-card",
+    "country": "IN",
+    "kind": "ration_card",
+    "name": "Ration Card (NFSA)",
+    "nativeName": "Ration Card",
+    "sizeMM": {
+      "w": 105,
+      "h": 148
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 7,
+    "names": {
+      "hi": "राशन कार्ड (NFSA)",
+      "bn": "রেশন কার্ড (NFSA)",
+      "ta": "குடும்ப அட்டை (NFSA)",
+      "te": "రేషన్ కార్డు (NFSA)",
+      "mr": "रेशन कार्ड (NFSA)",
+      "gu": "રાશન કાર્ડ (NFSA)",
+      "kn": "ರೇಷನ್ ಕಾರ್ಡ್ (NFSA)",
+      "ml": "റേഷൻ കാർഡ് (NFSA)",
+      "pa": "ਰਾਸ਼ਨ ਕਾਰਡ (NFSA)",
+      "ur": "راشن کارڈ (NFSA)",
+      "ar": "بطاقة التموين (NFSA)",
+      "es": "Tarjeta de racionamiento (NFSA)",
+      "fr": "Carte de rationnement (NFSA)",
+      "de": "Lebensmittelkarte (NFSA)",
+      "pt": "Cartão de racionamento (NFSA)",
+      "it": "Tessera annonaria (NFSA)",
+      "nl": "Rantsoenkaart (NFSA)",
+      "ru": "Продовольственная карта (NFSA)",
+      "zh-Hans": "配给卡（NFSA）",
+      "ja": "配給カード（NFSA）",
+      "ko": "배급 카드(NFSA)",
+      "id": "Kartu Jatah (NFSA)",
+      "tr": "Gıda Karnesi (NFSA)"
+    }
+  },
+  {
+    "id": "in-pensioner",
+    "country": "IN",
+    "kind": "pension_card",
+    "name": "Pensioner / Senior Citizen Card",
+    "nativeName": "Pensioner Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 8,
+    "names": {
+      "hi": "पेंशनभोगी / वरिष्ठ नागरिक कार्ड",
+      "bn": "পেনশনার / প্রবীণ নাগরিক কার্ড",
+      "ta": "ஓய்வூதியதாரர் / மூத்த குடிமகன் அட்டை",
+      "te": "పెన్షనర్ / సీనియర్ సిటిజన్ కార్డు",
+      "mr": "पेन्शनधारक / ज्येष्ठ नागरिक कार्ड",
+      "gu": "પેન્શનર / વરિષ્ઠ નાગરિક કાર્ડ",
+      "kn": "ಪಿಂಚಣಿದಾರರ / ಹಿರಿಯ ನಾಗರಿಕರ ಕಾರ್ಡ್",
+      "ml": "പെൻഷൻകാർ / മുതിർന്ന പൗരന്മാരുടെ കാർഡ്",
+      "pa": "ਪੈਨਸ਼ਨਰ / ਸੀਨੀਅਰ ਸਿਟੀਜ਼ਨ ਕਾਰਡ",
+      "ur": "پنشنر / سینئر شہری کارڈ",
+      "ar": "بطاقة المتقاعد / كبار السن",
+      "es": "Tarjeta de pensionista / de la tercera edad",
+      "fr": "Carte de retraité / de personne âgée",
+      "de": "Rentner-/Seniorenausweis",
+      "pt": "Cartão de pensionista / de sénior",
+      "it": "Tessera pensionato / anziani",
+      "nl": "Pensioenpas / seniorenpas",
+      "ru": "Удостоверение пенсионера / пожилого человека",
+      "zh-Hans": "退休人员 / 老年人卡",
+      "ja": "年金受給者 / 高齢者カード",
+      "ko": "연금 수급자 / 노인 카드",
+      "id": "Kartu Pensiunan / Lansia",
+      "tr": "Emekli / Yaşlı Vatandaş Kartı"
+    }
+  },
+  {
+    "id": "in-student-id",
+    "country": "IN",
+    "kind": "student_id",
+    "name": "School / College / Employee ID Card",
+    "nativeName": "Student ID Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 9,
+    "names": {
+      "hi": "स्कूल / कॉलेज / कर्मचारी पहचान पत्र",
+      "bn": "স্কুল / কলেজ / কর্মচারী আইডি কার্ড",
+      "ta": "பள்ளி / கல்லூரி / பணியாளர் அடையாள அட்டை",
+      "te": "స్కూల్ / కాలేజీ / ఉద్యోగి గుర్తింపు కార్డు",
+      "mr": "शाळा / महाविद्यालय / कर्मचारी ओळखपत्र",
+      "gu": "શાળા / કોલેજ / કર્મચારી ઓળખકાર્ડ",
+      "kn": "ಶಾಲೆ / ಕಾಲೇಜು / ಉದ್ಯೋಗಿ ಗುರುತಿನ ಚೀಟಿ",
+      "ml": "സ്കൂൾ / കോളേജ് / ജീവനക്കാരുടെ തിരിച്ചറിയൽ കാർഡ്",
+      "pa": "ਸਕੂਲ / ਕਾਲਜ / ਕਰਮਚਾਰੀ ਪਛਾਣ ਪੱਤਰ",
+      "ur": "اسکول / کالج / ملازم شناختی کارڈ",
+      "ar": "بطاقة مدرسة / كلية / موظف",
+      "es": "Carné de alumno / estudiante / empleado",
+      "fr": "Carte d'élève / d'étudiant / d'employé",
+      "de": "Schüler-, Studenten- oder Mitarbeiterausweis",
+      "pt": "Cartão de aluno / estudante / funcionário",
+      "it": "Tessera alunno / studente / dipendente",
+      "nl": "Leerlingen-, studenten- of personeelskaart",
+      "ru": "Удостоверение школьника / студента / сотрудника",
+      "zh-Hans": "学校 / 大学 / 员工证",
+      "ja": "学校・大学・社員のIDカード",
+      "ko": "학교 / 대학 / 직원 신분증",
+      "id": "Kartu Pelajar / Mahasiswa / Karyawan",
+      "tr": "Okul / Üniversite / Çalışan Kimlik Kartı"
+    }
+  },
+  {
+    "id": "generic-credit-card",
+    "country": null,
+    "kind": "bank_card",
+    "name": "Generic Credit Card (CR80)",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "featured": true,
+    "rank": 10,
+    "names": {
+      "hi": "सामान्य क्रेडिट कार्ड (CR80)",
+      "bn": "সাধারণ ক্রেডিট কার্ড (CR80)",
+      "ta": "பொதுவான கிரெடிட் கார்டு (CR80)",
+      "te": "సాధారణ క్రెడిట్ కార్డు (CR80)",
+      "mr": "सामान्य क्रेडिट कार्ड (CR80)",
+      "gu": "સામાન્ય ક્રેડિટ કાર્ડ (CR80)",
+      "kn": "ಸಾಮಾನ್ಯ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (CR80)",
+      "ml": "സാധാരണ ക്രെഡിറ്റ് കാർഡ് (CR80)",
+      "pa": "ਆਮ ਕ੍ਰੈਡਿਟ ਕਾਰਡ (CR80)",
+      "ur": "عام کریڈٹ کارڈ (CR80)",
+      "ar": "بطاقة ائتمان عامة (CR80)",
+      "es": "Tarjeta de crédito genérica (CR80)",
+      "fr": "Carte de crédit générique (CR80)",
+      "de": "Allgemeine Kreditkarte (CR80)",
+      "pt": "Cartão de crédito genérico (CR80)",
+      "it": "Carta di credito generica (CR80)",
+      "nl": "Algemene creditcard (CR80)",
+      "ru": "Стандартная кредитная карта (CR80)",
+      "zh-Hans": "通用信用卡（CR80）",
+      "ja": "汎用クレジットカード（CR80）",
+      "ko": "일반 신용카드(CR80)",
+      "id": "Kartu Kredit Umum (CR80)",
+      "tr": "Standart Kredi Kartı (CR80)"
+    }
+  },
+  {
+    "id": "generic-full-page",
+    "country": null,
+    "kind": "full_page",
+    "name": "Full Page Document",
+    "sizeMM": {
+      "w": 210,
+      "h": 297
+    },
+    "sides": 1,
+    "featured": true,
+    "rank": 11,
+    "names": {
+      "hi": "पूर्ण पृष्ठ दस्तावेज़",
+      "bn": "পূর্ণ পৃষ্ঠার নথি",
+      "ta": "முழுப் பக்க ஆவணம்",
+      "te": "పూర్తి పేజీ పత్రం",
+      "mr": "पूर्ण पृष्ठ दस्तऐवज",
+      "gu": "આખા પૃષ્ઠનો દસ્તાવેજ",
+      "kn": "ಪೂರ್ಣ ಪುಟದ ದಾಖಲೆ",
+      "ml": "പൂർണ്ണ പേജ് രേഖ",
+      "pa": "ਪੂਰਾ ਪੰਨਾ ਦਸਤਾਵੇਜ਼",
+      "ur": "مکمل صفحہ دستاویز",
+      "ar": "مستند صفحة كاملة",
+      "es": "Documento de página completa",
+      "fr": "Document pleine page",
+      "de": "Ganzseitiges Dokument",
+      "pt": "Documento de página inteira",
+      "it": "Documento a pagina intera",
+      "nl": "Document op volledige pagina",
+      "ru": "Документ на всю страницу",
+      "zh-Hans": "整页文档",
+      "ja": "ページ全体の書類",
+      "ko": "전체 페이지 문서",
+      "id": "Dokumen Halaman Penuh",
+      "tr": "Tam Sayfa Belge"
+    }
+  },
+  {
+    "id": "al-national-id",
+    "country": "AL",
+    "kind": "national_id",
+    "name": "Albanian Identity Card",
+    "nativeName": "Letërnjoftim",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "al-driving-licence",
+    "country": "AL",
+    "kind": "driving_licence",
+    "name": "Albanian Driving Licence",
+    "nativeName": "Patentë shoferi",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "al-passport-page",
+    "country": "AL",
+    "kind": "passport_page",
+    "name": "Albania Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "dz-national-id",
+    "country": "DZ",
+    "kind": "national_id",
+    "name": "Algerian National Identity Card",
+    "nativeName": "بطاقة التعريف الوطنية الجزائرية",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Biometric card issued since 2016 is described as credit-card sized (ISO/IEC 7810); no explicit millimetre figure in the cited source."
+  },
+  {
+    "id": "dz-passport-page",
+    "country": "DZ",
+    "kind": "passport_page",
+    "name": "Algerian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "ar-national-id",
+    "country": "AR",
+    "kind": "national_id",
+    "name": "Argentine National Identity Card (DNI)",
+    "nativeName": "Documento Nacional de Identidad",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "RENAPER Disposicion 1255/2023 specification table: card width 86 mm, height 54 mm (nominal, rounded ID-1). The 2026 electronic DNI is reported to be ID-1, 85.60 x 53.98 mm."
+  },
+  {
+    "id": "ar-passport-page",
+    "country": "AR",
+    "kind": "passport_page",
+    "name": "Argentine Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 87,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists the 2019 ordinary passport as 87 x 125 mm (ICAO ID-3 is nominally 88 x 125 mm)."
+  },
+  {
+    "id": "au-driving-licence",
+    "country": "AU",
+    "kind": "driving_licence",
+    "name": "Australian Driver Licence",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "No national licence: issued by states and territories. Wikipedia states state photo cards are credit card sized and produced on the same material/systems as driver licences; all state licences follow ISO ID-1 card size."
+  },
+  {
+    "id": "au-passport-page",
+    "country": "AU",
+    "kind": "passport_page",
+    "name": "Australian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Australian passports follow ICAO Doc 9303 (TD3 / ISO/IEC 7810 ID-3), booklet data page 125 x 88 mm landscape (recorded portrait 88 x 125 mm)."
+  },
+  {
+    "id": "au-other",
+    "country": "AU",
+    "kind": "other",
+    "name": "Australian Proof of Age Photo Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "State and territory photo cards / proof of age cards (NSW Photo Card, Victoria Proof of Age Card, etc.); Wikipedia states they are credit card sized."
+  },
+  {
+    "id": "at-national-id",
+    "country": "AT",
+    "kind": "national_id",
+    "name": "Austrian Identity Card",
+    "nativeName": "Personalausweis",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "at-driving-licence",
+    "country": "AT",
+    "kind": "driving_licence",
+    "name": "Austria Driving Licence",
+    "nativeName": "Führerschein",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "at-passport-page",
+    "country": "AT",
+    "kind": "passport_page",
+    "name": "Austria Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "az-national-id",
+    "country": "AZ",
+    "kind": "national_id",
+    "name": "Azerbaijan Identity Card",
+    "nativeName": "Azərbaycan vətəndaşının şəxsiyyət vəsiqəsi",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Azerbaijani Wikipedia: card dimensions are 85.6 x 54 mm."
+  },
+  {
+    "id": "az-passport-page",
+    "country": "AZ",
+    "kind": "passport_page",
+    "name": "Azerbaijani Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "bd-national-id",
+    "country": "BD",
+    "kind": "national_id",
+    "name": "Bangladesh Smart National Identity Card",
+    "nativeName": "জাতীয় পরিচয়পত্র",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Smart NID follows ISO/IEC 7810 ID-1 (85.6 x 54 mm); older laminated paper NIDs vary with cutting. Third-party source."
+  },
+  {
+    "id": "bd-passport-page",
+    "country": "BD",
+    "kind": "passport_page",
+    "name": "Bangladeshi Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "be-national-id",
+    "country": "BE",
+    "kind": "national_id",
+    "name": "Belgian Identity Card",
+    "nativeName": "Identiteitskaart / Carte d'identité / Personalausweis",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "be-driving-licence",
+    "country": "BE",
+    "kind": "driving_licence",
+    "name": "Belgium Driving Licence",
+    "nativeName": "Permis de conduire / Rijbewijs",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "be-passport-page",
+    "country": "BE",
+    "kind": "passport_page",
+    "name": "Belgium Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "bo-national-id",
+    "country": "BO",
+    "kind": "national_id",
+    "name": "Bolivian Identity Card",
+    "nativeName": "Cédula de Identidad",
+    "sizeMM": {
+      "w": 85,
+      "h": 55
+    },
+    "sides": 2,
+    "note": "Decreto Supremo 4924 (2023): 5.5 cm high x 8.5 cm wide, printed core with plastic laminate."
+  },
+  {
+    "id": "bo-passport-page",
+    "country": "BO",
+    "kind": "passport_page",
+    "name": "Bolivian Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Biometric passport stated to follow ICAO Doc 9303 (TD3, 125 x 88 mm). No Bolivian passport record in PRADO; country-specific dimension sheet not found."
+  },
+  {
+    "id": "ba-national-id",
+    "country": "BA",
+    "kind": "national_id",
+    "name": "Bosnia and Herzegovina Identity Card",
+    "nativeName": "Lična karta",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Sources describe a credit-card format measuring about 86 x 54 mm; catalogued as ISO/IEC 7810 ID-1."
+  },
+  {
+    "id": "ba-driving-licence",
+    "country": "BA",
+    "kind": "driving_licence",
+    "name": "Bosnia and Herzegovina Driving Licence",
+    "nativeName": "Vozačka dozvola",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Bosnian Wikipedia gives 86 x 54 mm (rounded credit-card/ID-1 format)."
+  },
+  {
+    "id": "ba-passport-page",
+    "country": "BA",
+    "kind": "passport_page",
+    "name": "Bosnia and Herzegovina Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "bw-national-id",
+    "country": "BW",
+    "kind": "national_id",
+    "name": "Botswana National Identity Card",
+    "nativeName": "Omang",
+    "sizeMM": {
+      "w": 95,
+      "h": 65
+    },
+    "sides": 2,
+    "note": "National Registration Regulations 1987 (S.I. 72 of 1987): laminated identity card measuring 65 mm by 95 mm (recorded landscape as 95 x 65 mm). The regulation is old; verify against the current Omang card if possible."
+  },
+  {
+    "id": "bw-passport-page",
+    "country": "BW",
+    "kind": "passport_page",
+    "name": "Botswana Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "br-national-id",
+    "country": "BR",
+    "kind": "national_id",
+    "name": "Brazilian Identity Card (CIN)",
+    "nativeName": "Carteira de Identidade Nacional",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Decreto 10.977/2022, Anexo II: polycarbonate card 85.6 x 53.98 mm. The optional paper version is 85 x 60 mm folded (170 x 60 mm open) and older state RGs vary in size."
+  },
+  {
+    "id": "br-driving-licence",
+    "country": "BR",
+    "kind": "driving_licence",
+    "name": "Brazilian Driving Licence (CNH)",
+    "nativeName": "Carteira Nacional de Habilitação",
+    "sizeMM": {
+      "w": 85,
+      "h": 60
+    },
+    "sides": 2,
+    "note": "Resolucao CONTRAN 886/2021, Anexo III: paper security document, 85 x 120 mm open and 85 x 60 mm folded. Size given is for the folded document."
+  },
+  {
+    "id": "br-passport-page",
+    "country": "BR",
+    "kind": "passport_page",
+    "name": "Brazilian Passport (Details Page)",
+    "nativeName": "Passaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "bg-national-id",
+    "country": "BG",
+    "kind": "national_id",
+    "name": "Bulgarian Identity Card",
+    "nativeName": "Лична карта",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "bg-driving-licence",
+    "country": "BG",
+    "kind": "driving_licence",
+    "name": "Bulgaria Driving Licence",
+    "nativeName": "Свидетелство за управление на моторни превозни средства",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "bg-passport-page",
+    "country": "BG",
+    "kind": "passport_page",
+    "name": "Bulgaria Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "kh-passport-page",
+    "country": "KH",
+    "kind": "passport_page",
+    "name": "Cambodian Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "cm-national-id",
+    "country": "CM",
+    "kind": "national_id",
+    "name": "Cameroonian National Identity Card",
+    "nativeName": "Carte nationale d'identité",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "DGSN (Police Camerounaise): dimensions defined under ISO/IEC 7810 format ID-1, 85.60 mm x 53.98 mm x 0.76 mm; ICAO Doc 9303 TD1."
+  },
+  {
+    "id": "cm-passport-page",
+    "country": "CM",
+    "kind": "passport_page",
+    "name": "Cameroonian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "ca-driving-licence",
+    "country": "CA",
+    "kind": "driving_licence",
+    "name": "Canadian Driver's Licence or Provincial Photo ID",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Issued by provinces and territories under the AAMVA DL/ID Card Design Standard, which requires ISO/IEC 7810 ID-1 dimensions. Design varies by province; British Columbia, Ontario and others use the same ID-1 size."
+  },
+  {
+    "id": "ca-residence-permit",
+    "country": "CA",
+    "kind": "residence_permit",
+    "name": "Canadian Permanent Resident Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "ISO/IEC 7810 ID-1 (credit-card sized) card."
+  },
+  {
+    "id": "ca-passport-page",
+    "country": "CA",
+    "kind": "passport_page",
+    "name": "Canadian Passport (Details Page)",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists the 2023 Canadian passport as 88 x 125 mm (ICAO ID-3)."
+  },
+  {
+    "id": "cl-national-id",
+    "country": "CL",
+    "kind": "national_id",
+    "name": "Chilean Identity Card",
+    "nativeName": "Cédula de Identidad",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Resolucion 466 Exenta (2024): nominal dimensions conform to ISO/IEC 7810 ID-1. The earlier Resolucion 861 Exenta stated 53.98 x 85.60 mm."
+  },
+  {
+    "id": "cl-passport-page",
+    "country": "CL",
+    "kind": "passport_page",
+    "name": "Chilean Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "cn-national-id",
+    "country": "CN",
+    "kind": "national_id",
+    "name": "Chinese Resident Identity Card",
+    "nativeName": "居民身份证",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Second-generation card; 85.60 x 54.00 x 1.00 mm per GA/T 448-2021."
+  },
+  {
+    "id": "cn-driving-licence",
+    "country": "CN",
+    "kind": "driving_licence",
+    "name": "Chinese Motor Vehicle Driving Licence",
+    "nativeName": "机动车驾驶证",
+    "sizeMM": {
+      "w": 95,
+      "h": 66
+    },
+    "sides": 2,
+    "note": "GA 482-2012: laminated main page sleeve is 95 x 66 mm (tolerance 0.5 mm); inner paper core is 88 x 60 mm. Sub-page is a separate unlaminated sheet."
+  },
+  {
+    "id": "cn-passport-page",
+    "country": "CN",
+    "kind": "passport_page",
+    "name": "Chinese Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "co-national-id",
+    "country": "CO",
+    "kind": "national_id",
+    "name": "Colombian Citizenship Card",
+    "nativeName": "Cédula de Ciudadanía",
+    "sizeMM": {
+      "w": 85,
+      "h": 55
+    },
+    "sides": 2,
+    "note": "Registraduria quoted by Semana: yellow hologram card is 8.5 x 5.5 cm (85 x 55 mm). The newer polycarbonate digital card is ISO ID-1 (85.6 x 53.98 mm); some sources give 8.8 x 5.5 cm for the yellow card."
+  },
+  {
+    "id": "co-passport-page",
+    "country": "CO",
+    "kind": "passport_page",
+    "name": "Colombian Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "cr-national-id",
+    "country": "CR",
+    "kind": "national_id",
+    "name": "Costa Rican Identity Card",
+    "nativeName": "Cédula de Identidad",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Tribunal Supremo de Elecciones: 85.60 x 53.98 mm per ISO 7810 ID-1 (2025 design)."
+  },
+  {
+    "id": "cr-passport-page",
+    "country": "CR",
+    "kind": "passport_page",
+    "name": "Costa Rican Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO has a passport record for Costa Rica (CRI-AO-01001); ICAO TD3 nominal size used as no Costa Rica-specific dimension sheet was found."
+  },
+  {
+    "id": "ci-national-id",
+    "country": "CI",
+    "kind": "national_id",
+    "name": "Ivorian National Identity Card",
+    "nativeName": "Carte nationale d'identité",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Journal Officiel text: the CNI obeys ID-1 ISO 7810 / TD-1 ICAO 9303 dimensions (nominal 85.6 x 53.98 mm; tolerances 85.47-85.72 x 53.92-54.03 mm)."
+  },
+  {
+    "id": "ci-passport-page",
+    "country": "CI",
+    "kind": "passport_page",
+    "name": "Ivorian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "hr-national-id",
+    "country": "HR",
+    "kind": "national_id",
+    "name": "Croatian Identity Card",
+    "nativeName": "Osobna iskaznica",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "hr-driving-licence",
+    "country": "HR",
+    "kind": "driving_licence",
+    "name": "Croatia Driving Licence",
+    "nativeName": "Vozačka dozvola",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "hr-passport-page",
+    "country": "HR",
+    "kind": "passport_page",
+    "name": "Croatia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "cu-national-id",
+    "country": "CU",
+    "kind": "national_id",
+    "name": "Cuban Identity Card",
+    "nativeName": "Carné de Identidad",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "MININT officials quoted on Mesa Redonda: polycarbonate card with 86 x 54 mm format (2014 model, still in use)."
+  },
+  {
+    "id": "cu-passport-page",
+    "country": "CU",
+    "kind": "passport_page",
+    "name": "Cuban Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "cy-national-id",
+    "country": "CY",
+    "kind": "national_id",
+    "name": "Cypriot Identity Card",
+    "nativeName": "Δελτίο Ταυτότητας",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "cy-driving-licence",
+    "country": "CY",
+    "kind": "driving_licence",
+    "name": "Cypriot Driving Licence",
+    "nativeName": "Άδεια οδήγησης",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "EU ID-1 driving licence (credit-card style)."
+  },
+  {
+    "id": "cy-passport-page",
+    "country": "CY",
+    "kind": "passport_page",
+    "name": "Cyprus Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "cz-national-id",
+    "country": "CZ",
+    "kind": "national_id",
+    "name": "Czech Identity Card",
+    "nativeName": "Občanský průkaz",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "cz-driving-licence",
+    "country": "CZ",
+    "kind": "driving_licence",
+    "name": "Czechia Driving Licence",
+    "nativeName": "Řidičský průkaz",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "cz-passport-page",
+    "country": "CZ",
+    "kind": "passport_page",
+    "name": "Czechia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "dk-driving-licence",
+    "country": "DK",
+    "kind": "driving_licence",
+    "name": "Denmark Driving Licence",
+    "nativeName": "Kørekort",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Driving licence is the main photo ID in Denmark (no national ID card is issued)."
+  },
+  {
+    "id": "dk-passport-page",
+    "country": "DK",
+    "kind": "passport_page",
+    "name": "Denmark Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "do-national-id",
+    "country": "DO",
+    "kind": "national_id",
+    "name": "Dominican Republic Identity Card",
+    "nativeName": "Cédula de Identidad y Electoral",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "JCE Resolution 18-2025: 85.60 mm wide x 53.98 mm high. JCE procurement specifications also require ISO/IEC 7810 ID-1."
+  },
+  {
+    "id": "do-passport-page",
+    "country": "DO",
+    "kind": "passport_page",
+    "name": "Dominican Republic Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 86,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists the ordinary passport as 86 x 125 mm, narrower than the usual 88 x 125 mm ID-3 booklet."
+  },
+  {
+    "id": "ec-national-id",
+    "country": "EC",
+    "kind": "national_id",
+    "name": "Ecuadorian Identity Card",
+    "nativeName": "Cédula de Identidad",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Polycarbonate card made to ISO/IEC 7810 ID-1 (85.6 x 53.98 mm). Dimensions come from secondary reporting; the Registro Civil only states the card follows ICAO recommendations."
+  },
+  {
+    "id": "ec-passport-page",
+    "country": "EC",
+    "kind": "passport_page",
+    "name": "Ecuadorian Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "eg-national-id",
+    "country": "EG",
+    "kind": "national_id",
+    "name": "Egyptian National Identity Card",
+    "nativeName": "بطاقة تحقيق الشخصية",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Secondary source states the card conforms to ISO/IEC 7810 ID-1 (85.6 x 53.98 mm). No official Egyptian specification page with dimensions was found."
+  },
+  {
+    "id": "eg-passport-page",
+    "country": "EG",
+    "kind": "passport_page",
+    "name": "Egyptian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "ee-national-id",
+    "country": "EE",
+    "kind": "national_id",
+    "name": "Estonian Identity Card",
+    "nativeName": "Isikutunnistus",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "ee-driving-licence",
+    "country": "EE",
+    "kind": "driving_licence",
+    "name": "Estonia Driving Licence",
+    "nativeName": "Juhiluba",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "ee-passport-page",
+    "country": "EE",
+    "kind": "passport_page",
+    "name": "Estonia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "fi-national-id",
+    "country": "FI",
+    "kind": "national_id",
+    "name": "Finnish Identity Card",
+    "nativeName": "Henkilökortti",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "fi-driving-licence",
+    "country": "FI",
+    "kind": "driving_licence",
+    "name": "Finland Driving Licence",
+    "nativeName": "Ajokortti",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "fi-passport-page",
+    "country": "FI",
+    "kind": "passport_page",
+    "name": "Finland Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "fr-national-id",
+    "country": "FR",
+    "kind": "national_id",
+    "name": "French National Identity Card",
+    "nativeName": "Carte nationale d'identité",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "ID-1 card introduced in 2021; the older 105 x 74 mm paper card is listed separately."
+  },
+  {
+    "id": "fr-driving-licence",
+    "country": "FR",
+    "kind": "driving_licence",
+    "name": "France Driving Licence",
+    "nativeName": "Permis de conduire",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit-card format introduced in 2013; older 106 x 222 mm pink paper licences remain valid until 2033 but are not card format."
+  },
+  {
+    "id": "fr-health-card",
+    "country": "FR",
+    "kind": "health_card",
+    "name": "French Health Insurance Card",
+    "nativeName": "Carte Vitale",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Explicitly ID-1 format."
+  },
+  {
+    "id": "fr-passport-page",
+    "country": "FR",
+    "kind": "passport_page",
+    "name": "France Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "fr-other",
+    "country": "FR",
+    "kind": "other",
+    "name": "French National Identity Card (Old Paper Format)",
+    "nativeName": "Carte nationale d'identité (ancien format)",
+    "sizeMM": {
+      "w": 105,
+      "h": 74
+    },
+    "sides": 2,
+    "note": "Laminated paper card issued 1994-2021; still valid until printed expiry (up to the 2030s)."
+  },
+  {
+    "id": "de-national-id",
+    "country": "DE",
+    "kind": "national_id",
+    "name": "German Identity Card",
+    "nativeName": "Personalausweis",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "de-driving-licence",
+    "country": "DE",
+    "kind": "driving_licence",
+    "name": "Germany Driving Licence",
+    "nativeName": "Führerschein",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "de-health-card",
+    "country": "DE",
+    "kind": "health_card",
+    "name": "German Electronic Health Insurance Card",
+    "nativeName": "Elektronische Gesundheitskarte",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Chip card in bank card (Scheckkarten) format."
+  },
+  {
+    "id": "de-residence-permit",
+    "country": "DE",
+    "kind": "residence_permit",
+    "name": "German Electronic Residence Permit",
+    "nativeName": "Elektronischer Aufenthaltstitel",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Polycarbonate card in ID-1 format."
+  },
+  {
+    "id": "de-passport-page",
+    "country": "DE",
+    "kind": "passport_page",
+    "name": "Germany Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "gh-national-id",
+    "country": "GH",
+    "kind": "national_id",
+    "name": "Ghana Card",
+    "nativeName": "Ghana Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Issued by the National Identification Authority; Wikipedia states it is in ID-1 format and the size of a credit card."
+  },
+  {
+    "id": "gh-passport-page",
+    "country": "GH",
+    "kind": "passport_page",
+    "name": "Ghanaian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "gr-national-id",
+    "country": "GR",
+    "kind": "national_id",
+    "name": "Greek Identity Card",
+    "nativeName": "Δελτίο ταυτότητας",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "gr-driving-licence",
+    "country": "GR",
+    "kind": "driving_licence",
+    "name": "Greece Driving Licence",
+    "nativeName": "Άδεια οδήγησης",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "gr-passport-page",
+    "country": "GR",
+    "kind": "passport_page",
+    "name": "Greece Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "gt-national-id",
+    "country": "GT",
+    "kind": "national_id",
+    "name": "Guatemalan Personal Identification Document (DPI)",
+    "nativeName": "Documento Personal de Identificación",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "RENAP states the polycarbonate DPI has the same dimensions as a credit card (ISO/IEC 7810 ID-1)."
+  },
+  {
+    "id": "gt-passport-page",
+    "country": "GT",
+    "kind": "passport_page",
+    "name": "Guatemalan Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "IGM states Guatemalan passports follow ICAO standards (TD3, 125 x 88 mm). Guatemala has no PRADO passport record."
+  },
+  {
+    "id": "hk-national-id",
+    "country": "HK",
+    "kind": "national_id",
+    "name": "Hong Kong Smart Identity Card",
+    "nativeName": "香港身份證",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Immigration Department: 'the size of a standard credit card' (ISO/IEC 7810 ID-1, 85.60 x 53.98 mm)."
+  },
+  {
+    "id": "hk-passport-page",
+    "country": "HK",
+    "kind": "passport_page",
+    "name": "Hong Kong SAR Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "hu-national-id",
+    "country": "HU",
+    "kind": "national_id",
+    "name": "Hungarian Identity Card",
+    "nativeName": "Személyazonosító igazolvány",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "hu-driving-licence",
+    "country": "HU",
+    "kind": "driving_licence",
+    "name": "Hungary Driving Licence",
+    "nativeName": "Vezetői engedély",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "hu-passport-page",
+    "country": "HU",
+    "kind": "passport_page",
+    "name": "Hungary Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "is-national-id",
+    "country": "IS",
+    "kind": "national_id",
+    "name": "Icelandic Identity Card",
+    "nativeName": "Nafnskírteini",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "is-driving-licence",
+    "country": "IS",
+    "kind": "driving_licence",
+    "name": "Iceland Driving Licence",
+    "nativeName": "Ökuskírteini",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "EC database lists model IS8 (86 x 54 mm); model IS9 issued since 2024 has the same ID-1 format."
+  },
+  {
+    "id": "is-passport-page",
+    "country": "IS",
+    "kind": "passport_page",
+    "name": "Iceland Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "id-national-id",
+    "country": "ID",
+    "kind": "national_id",
+    "name": "Indonesian Electronic Identity Card (e-KTP)",
+    "nativeName": "Kartu Tanda Penduduk elektronik",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Permendagri No. 38/2009 (and No. 72/2022): 85.60 x 53.98 mm, 0.76-1 mm thick, based on ISO/IEC 7810:2003."
+  },
+  {
+    "id": "id-passport-page",
+    "country": "ID",
+    "kind": "passport_page",
+    "name": "Indonesian Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ir-national-id",
+    "country": "IR",
+    "kind": "national_id",
+    "name": "Iranian Smart National Identity Card",
+    "nativeName": "کارت هوشمند ملی",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Designed to ISO/IEC 7810 ID-1: nominal 85.6 x 53.98 mm, about 0.76 mm thick."
+  },
+  {
+    "id": "ir-passport-page",
+    "country": "IR",
+    "kind": "passport_page",
+    "name": "Iranian Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "iq-national-id",
+    "country": "IQ",
+    "kind": "national_id",
+    "name": "Iraqi National Card",
+    "nativeName": "البطاقة الوطنية",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "ISO/IEC 7810 ID-1 (credit card size) polycarbonate card with RFID chip."
+  },
+  {
+    "id": "iq-passport-page",
+    "country": "IQ",
+    "kind": "passport_page",
+    "name": "Iraqi Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ie-driving-licence",
+    "country": "IE",
+    "kind": "driving_licence",
+    "name": "Ireland Driving Licence",
+    "nativeName": "Ceadúnas tiomána",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "ie-passport-card",
+    "country": "IE",
+    "kind": "passport_card",
+    "name": "Irish Passport Card",
+    "nativeName": "Cárta Pas Éireannach",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit card-sized passport card; Ireland does not issue a national identity card."
+  },
+  {
+    "id": "ie-passport-page",
+    "country": "IE",
+    "kind": "passport_page",
+    "name": "Ireland Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "il-national-id",
+    "country": "IL",
+    "kind": "national_id",
+    "name": "Israeli Identity Card (Teudat Zehut)",
+    "nativeName": "תעודת זהות",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit-card-sized (ISO/IEC 7810 ID-1)."
+  },
+  {
+    "id": "il-passport-page",
+    "country": "IL",
+    "kind": "passport_page",
+    "name": "Israeli Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "it-national-id",
+    "country": "IT",
+    "kind": "national_id",
+    "name": "Italian Electronic Identity Card",
+    "nativeName": "Carta d'identità elettronica",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "it-driving-licence",
+    "country": "IT",
+    "kind": "driving_licence",
+    "name": "Italy Driving Licence",
+    "nativeName": "Patente di guida",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "it-health-card",
+    "country": "IT",
+    "kind": "health_card",
+    "name": "Italian Health Insurance Card",
+    "nativeName": "Tessera sanitaria",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Same dimensions as a bank card (ID-1)."
+  },
+  {
+    "id": "it-passport-page",
+    "country": "IT",
+    "kind": "passport_page",
+    "name": "Italy Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "jp-national-id",
+    "country": "JP",
+    "kind": "national_id",
+    "name": "Japanese Individual Number Card (My Number Card)",
+    "nativeName": "マイナンバーカード",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Statutory tolerance is 53.92-54.03 mm high x 85.47-85.72 mm wide; 85.60 x 53.98 mm nominal ID-1."
+  },
+  {
+    "id": "jp-driving-licence",
+    "country": "JP",
+    "kind": "driving_licence",
+    "name": "Japanese Driver's Licence",
+    "nativeName": "運転免許証",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "National Police Agency specification adopts JIS X 6301 (ISO/IEC 7810) ID-1 size."
+  },
+  {
+    "id": "jp-health-card",
+    "country": "JP",
+    "kind": "health_card",
+    "name": "Japanese Health Insurance Card",
+    "nativeName": "健康保険被保険者証",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "National Health Insurance regulation fixes the card at 54 mm high x 86 mm wide. New health insurance cards stopped being issued in Dec 2024; their successor 資格確認書 can also be a 54 x 86 mm card."
+  },
+  {
+    "id": "jp-residence-permit",
+    "country": "JP",
+    "kind": "residence_permit",
+    "name": "Japanese Residence Card",
+    "nativeName": "在留カード",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "MOJ FAQ Q24 states the card has the same shape and dimensions as the driver's licence (ID-1); the page does not print the numbers itself. Since June 2026 a Specified Residence Card can integrate My Number Card functions."
+  },
+  {
+    "id": "jp-passport-page",
+    "country": "JP",
+    "kind": "passport_page",
+    "name": "Japanese Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "jo-passport-page",
+    "country": "JO",
+    "kind": "passport_page",
+    "name": "Jordanian Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "kz-national-id",
+    "country": "KZ",
+    "kind": "national_id",
+    "name": "Kazakhstan Identity Card",
+    "nativeName": "Қазақстан Республикасы азаматының жеке куәлігі",
+    "sizeMM": {
+      "w": 85.72,
+      "h": 54.03
+    },
+    "sides": 2,
+    "note": "Smart card measuring 85.72 x 54.03 mm with rounded corners; these are the upper ID-1 tolerance limits."
+  },
+  {
+    "id": "kz-passport-page",
+    "country": "KZ",
+    "kind": "passport_page",
+    "name": "Kazakhstani Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ke-national-id",
+    "country": "KE",
+    "kind": "national_id",
+    "name": "Kenyan National Identity Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Second-generation (1995) and current plastic (2011 onward) national ID are described as credit-card sized. No official dimension figure was located."
+  },
+  {
+    "id": "ke-passport-page",
+    "country": "KE",
+    "kind": "passport_page",
+    "name": "Kenyan Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "kw-passport-page",
+    "country": "KW",
+    "kind": "passport_page",
+    "name": "Kuwaiti Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "lv-national-id",
+    "country": "LV",
+    "kind": "national_id",
+    "name": "Latvian Identity Card",
+    "nativeName": "Personas apliecība",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "lv-driving-licence",
+    "country": "LV",
+    "kind": "driving_licence",
+    "name": "Latvia Driving Licence",
+    "nativeName": "Vadītāja apliecība",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "lv-passport-page",
+    "country": "LV",
+    "kind": "passport_page",
+    "name": "Latvia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "lb-national-id",
+    "country": "LB",
+    "kind": "national_id",
+    "name": "Lebanese Identity Card",
+    "nativeName": "بطاقة الهوية اللبنانية",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Current version is an ISO/IEC 7810 ID-1 (credit card size) card with RFID chip."
+  },
+  {
+    "id": "lb-passport-page",
+    "country": "LB",
+    "kind": "passport_page",
+    "name": "Lebanese Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "lt-national-id",
+    "country": "LT",
+    "kind": "national_id",
+    "name": "Lithuanian Identity Card",
+    "nativeName": "Asmens tapatybės kortelė",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "lt-driving-licence",
+    "country": "LT",
+    "kind": "driving_licence",
+    "name": "Lithuania Driving Licence",
+    "nativeName": "Vairuotojo pažymėjimas",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "lt-passport-page",
+    "country": "LT",
+    "kind": "passport_page",
+    "name": "Lithuania Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "lu-national-id",
+    "country": "LU",
+    "kind": "national_id",
+    "name": "Luxembourg Identity Card",
+    "nativeName": "Carte d'identité",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "lu-driving-licence",
+    "country": "LU",
+    "kind": "driving_licence",
+    "name": "Luxembourg Driving Licence",
+    "nativeName": "Permis de conduire",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "lu-passport-page",
+    "country": "LU",
+    "kind": "passport_page",
+    "name": "Luxembourg Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "my-national-id",
+    "country": "MY",
+    "kind": "national_id",
+    "name": "Malaysian Identity Card (MyKad)",
+    "nativeName": "MyKad",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Made in ISO/IEC 7810 ID-1 format (standard credit card format)."
+  },
+  {
+    "id": "my-passport-page",
+    "country": "MY",
+    "kind": "passport_page",
+    "name": "Malaysian Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "mt-national-id",
+    "country": "MT",
+    "kind": "national_id",
+    "name": "Maltese Identity Card",
+    "nativeName": "Karta tal-Identità",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "mt-driving-licence",
+    "country": "MT",
+    "kind": "driving_licence",
+    "name": "Malta Driving Licence",
+    "nativeName": "Liċenzja tas-sewqan",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "mt-passport-page",
+    "country": "MT",
+    "kind": "passport_page",
+    "name": "Malta Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "mx-voter-id",
+    "country": "MX",
+    "kind": "voter_id",
+    "name": "Mexican Voter ID (INE)",
+    "nativeName": "Credencial para Votar",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Official INE model published in the Diario Oficial: height 53.98 mm, length 85.60 mm, thickness 0.76 mm. This is the de facto national identity card in Mexico."
+  },
+  {
+    "id": "mx-passport-page",
+    "country": "MX",
+    "kind": "passport_page",
+    "name": "Mexican Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "md-national-id",
+    "country": "MD",
+    "kind": "national_id",
+    "name": "Moldovan Identity Card",
+    "nativeName": "Carte de identitate",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "New electronic ID-1 card introduced in April 2025; the older 2013-series buletin de identitate (86.5 x 54 mm) is listed separately."
+  },
+  {
+    "id": "md-passport-page",
+    "country": "MD",
+    "kind": "passport_page",
+    "name": "Moldova Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "md-other",
+    "country": "MD",
+    "kind": "other",
+    "name": "Moldovan Identity Card (2013 Series)",
+    "nativeName": "Buletin de identitate",
+    "sizeMM": {
+      "w": 86.5,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Older buletin de identitate card (86.5 x 54 mm); new ID-1 electronic identity card introduced in April 2025."
+  },
+  {
+    "id": "mn-passport-page",
+    "country": "MN",
+    "kind": "passport_page",
+    "name": "Mongolian Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ma-national-id",
+    "country": "MA",
+    "kind": "national_id",
+    "name": "Moroccan National Identity Card",
+    "nativeName": "Carte nationale d'identité électronique",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "2020-generation CNIE is described as an electronic ID-1 smart card. French Wikipedia states 86 x 54 mm (rounded ID-1), same format."
+  },
+  {
+    "id": "ma-passport-page",
+    "country": "MA",
+    "kind": "passport_page",
+    "name": "Moroccan Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "mz-national-id",
+    "country": "MZ",
+    "kind": "national_id",
+    "name": "Mozambican National Identity Card",
+    "nativeName": "Bilhete de Identidade",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Decree 11/2008, Article 1: biometric BI dimensions 86 x 54 mm per ID-1 ISO 7810. Wikipedia describes the older laminated BI as 10.5 x 7.2 cm; sources disagree."
+  },
+  {
+    "id": "mz-passport-page",
+    "country": "MZ",
+    "kind": "passport_page",
+    "name": "Mozambican Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "mm-passport-page",
+    "country": "MM",
+    "kind": "passport_page",
+    "name": "Myanmar Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "na-national-id",
+    "country": "NA",
+    "kind": "national_id",
+    "name": "Namibian National Identity Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Source describes the Namibian ID card as 'credit card size' with photo on front, fingerprint and barcode on back; no explicit millimetre figure found."
+  },
+  {
+    "id": "na-passport-page",
+    "country": "NA",
+    "kind": "passport_page",
+    "name": "Namibian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "np-passport-page",
+    "country": "NP",
+    "kind": "passport_page",
+    "name": "Nepali Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "nl-national-id",
+    "country": "NL",
+    "kind": "national_id",
+    "name": "Dutch Identity Card",
+    "nativeName": "Nederlandse identiteitskaart",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "nl-driving-licence",
+    "country": "NL",
+    "kind": "driving_licence",
+    "name": "Netherlands Driving Licence",
+    "nativeName": "Rijbewijs",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "nl-passport-page",
+    "country": "NL",
+    "kind": "passport_page",
+    "name": "Netherlands Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "nz-passport-page",
+    "country": "NZ",
+    "kind": "passport_page",
+    "name": "New Zealand Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "ng-national-id",
+    "country": "NG",
+    "kind": "national_id",
+    "name": "Nigerian National e-ID Card",
+    "nativeName": "National e-ID Card (General Multi-Purpose Card)",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Source (a thesis) states the NIMC National e-ID Card meets the ISO/IEC 7810 ID-1 specification (85.60 x 53.98 mm). No NIMC page stating dimensions was found."
+  },
+  {
+    "id": "ng-passport-page",
+    "country": "NG",
+    "kind": "passport_page",
+    "name": "Nigerian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "mk-national-id",
+    "country": "MK",
+    "kind": "national_id",
+    "name": "North Macedonian Identity Card",
+    "nativeName": "Лична карта",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "mk-driving-licence",
+    "country": "MK",
+    "kind": "driving_licence",
+    "name": "North Macedonian Driving Licence",
+    "nativeName": "Возачка дозвола",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit-card-sized card since 2007."
+  },
+  {
+    "id": "mk-passport-page",
+    "country": "MK",
+    "kind": "passport_page",
+    "name": "North Macedonia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "no-national-id",
+    "country": "NO",
+    "kind": "national_id",
+    "name": "Norwegian Identity Card",
+    "nativeName": "Nasjonalt ID-kort",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "no-driving-licence",
+    "country": "NO",
+    "kind": "driving_licence",
+    "name": "Norwegian Driving Licence",
+    "nativeName": "Førerkort",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Norwegian Wikipedia describes the plastic card as bank card format (ID-1)."
+  },
+  {
+    "id": "no-passport-page",
+    "country": "NO",
+    "kind": "passport_page",
+    "name": "Norway Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "pk-national-id",
+    "country": "PK",
+    "kind": "national_id",
+    "name": "Pakistan Computerised National Identity Card (CNIC)",
+    "nativeName": "قومی شناختی کارڈ",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "ISO/IEC 7810 ID-1 (85.60 x 53.98 mm, 3.18 mm corner radius); smart CNIC, NICOP and POC use the same card size. Third-party source; NADRA does not publish exact millimetres."
+  },
+  {
+    "id": "pk-passport-page",
+    "country": "PK",
+    "kind": "passport_page",
+    "name": "Pakistani Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "pa-passport-page",
+    "country": "PA",
+    "kind": "passport_page",
+    "name": "Panamanian Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "py-national-id",
+    "country": "PY",
+    "kind": "national_id",
+    "name": "Paraguayan Identity Card",
+    "nativeName": "Cédula de Identidad Civil",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "PRADO lists 86 x 54 mm. Wikipedia and other references describe the card as credit-card sized (ISO ID-1, 85.6 x 53.98 mm), so the two differ only by rounding."
+  },
+  {
+    "id": "py-passport-page",
+    "country": "PY",
+    "kind": "passport_page",
+    "name": "Paraguayan Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists the 2023 ordinary passport as 88 x 125 mm."
+  },
+  {
+    "id": "pe-national-id",
+    "country": "PE",
+    "kind": "national_id",
+    "name": "Peruvian National Identity Document (DNI)",
+    "nativeName": "Documento Nacional de Identidad",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "RENIEC technical manual: laminated DNI conforms to ISO/IEC 7810 ID-1 (53.98 x 85.60 mm). The unlaminated inner card is 81.6 x 51.0 mm."
+  },
+  {
+    "id": "pe-passport-page",
+    "country": "PE",
+    "kind": "passport_page",
+    "name": "Peruvian Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "ph-national-id",
+    "country": "PH",
+    "kind": "national_id",
+    "name": "Philippine Identification Card (PhilID)",
+    "nativeName": "Pambansang Pagkakakilanlan",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Physical PhilID polycarbonate card is ISO/IEC 7810 ID-1 (85.60 x 53.98 mm); printed ePhilID is A5 paper (148 x 210 mm). PSA does not publish exact millimetres; third-party source."
+  },
+  {
+    "id": "ph-passport-page",
+    "country": "PH",
+    "kind": "passport_page",
+    "name": "Philippine Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "pl-national-id",
+    "country": "PL",
+    "kind": "national_id",
+    "name": "Polish Identity Card",
+    "nativeName": "Dowód osobisty",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "pl-driving-licence",
+    "country": "PL",
+    "kind": "driving_licence",
+    "name": "Polish Driving Licence",
+    "nativeName": "Prawo jazdy",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "pl-passport-page",
+    "country": "PL",
+    "kind": "passport_page",
+    "name": "Poland Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "pt-national-id",
+    "country": "PT",
+    "kind": "national_id",
+    "name": "Portuguese Citizen Card",
+    "nativeName": "Cartão de Cidadão",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "pt-driving-licence",
+    "country": "PT",
+    "kind": "driving_licence",
+    "name": "Portugal Driving Licence",
+    "nativeName": "Carta de condução",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "pt-passport-page",
+    "country": "PT",
+    "kind": "passport_page",
+    "name": "Portugal Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "qa-passport-page",
+    "country": "QA",
+    "kind": "passport_page",
+    "name": "Qatari Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ro-national-id",
+    "country": "RO",
+    "kind": "national_id",
+    "name": "Romanian Identity Card",
+    "nativeName": "Carte de identitate",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "New ID-1 model rolled out nationwide in 2025; older ID-2 (105 x 74 mm) cards remain valid until expiry and are listed separately."
+  },
+  {
+    "id": "ro-driving-licence",
+    "country": "RO",
+    "kind": "driving_licence",
+    "name": "Romania Driving Licence",
+    "nativeName": "Permis de conducere",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "ro-passport-page",
+    "country": "RO",
+    "kind": "passport_page",
+    "name": "Romania Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "ro-other",
+    "country": "RO",
+    "kind": "other",
+    "name": "Romanian Identity Card (Old ID-2 Format)",
+    "nativeName": "Carte de identitate (format ID-2)",
+    "sizeMM": {
+      "w": 105,
+      "h": 74
+    },
+    "sides": 2,
+    "note": "ID-2 card issued 1997-2025; remains valid until expiry (some cards to 2031)."
+  },
+  {
+    "id": "ru-driving-licence",
+    "country": "RU",
+    "kind": "driving_licence",
+    "name": "Russian Driving Licence",
+    "nativeName": "Водительское удостоверение",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Russian sources quote 85.6 x 54 mm (rounded ID-1); laminated plastic card introduced in 2011."
+  },
+  {
+    "id": "ru-passport-page",
+    "country": "RU",
+    "kind": "passport_page",
+    "name": "Russia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "ru-other",
+    "country": "RU",
+    "kind": "other",
+    "name": "Russian Internal Passport",
+    "nativeName": "Паспорт гражданина Российской Федерации",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Domestic 20-page booklet (not card format), 88 x 125 mm; main data spread shown. Main domestic ID in Russia."
+  },
+  {
+    "id": "rw-national-id",
+    "country": "RW",
+    "kind": "national_id",
+    "name": "Rwandan National Identity Card",
+    "nativeName": "Indangamuntu",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Official Gazette special of 13/09/2013, Article 4: ID-1 ISO/IEC 7810, 85.6 mm x 54 mm x 0.76 mm."
+  },
+  {
+    "id": "rw-passport-page",
+    "country": "RW",
+    "kind": "passport_page",
+    "name": "Rwandan Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "sa-national-id",
+    "country": "SA",
+    "kind": "national_id",
+    "name": "Saudi National Identity Card",
+    "nativeName": "بطاقة الهوية الوطنية",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit-card-sized (ISO/IEC 7810 ID-1, 85.60 x 53.98 mm)."
+  },
+  {
+    "id": "sa-passport-page",
+    "country": "SA",
+    "kind": "passport_page",
+    "name": "Saudi Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "sn-national-id",
+    "country": "SN",
+    "kind": "national_id",
+    "name": "Senegalese ECOWAS Biometric Identity Card",
+    "nativeName": "Carte d'identité biométrique CEDEAO",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "EU Council PRADO entry for the ECOWAS identity card (first issued 2019): format width 86 mm, height 54 mm."
+  },
+  {
+    "id": "sn-passport-page",
+    "country": "SN",
+    "kind": "passport_page",
+    "name": "Senegalese Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "rs-national-id",
+    "country": "RS",
+    "kind": "national_id",
+    "name": "Serbian Identity Card",
+    "nativeName": "Лична карта",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "rs-driving-licence",
+    "country": "RS",
+    "kind": "driving_licence",
+    "name": "Serbian Driving Licence",
+    "nativeName": "Возачка дозвола",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "EU-standard credit-card-style card since 2011."
+  },
+  {
+    "id": "rs-passport-page",
+    "country": "RS",
+    "kind": "passport_page",
+    "name": "Serbia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "sg-national-id",
+    "country": "SG",
+    "kind": "national_id",
+    "name": "Singapore National Registration Identity Card (NRIC)",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit card-size polycarbonate card (ISO/IEC 7810 ID-1)."
+  },
+  {
+    "id": "sg-passport-page",
+    "country": "SG",
+    "kind": "passport_page",
+    "name": "Singaporean Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "sk-national-id",
+    "country": "SK",
+    "kind": "national_id",
+    "name": "Slovak Identity Card",
+    "nativeName": "Občiansky preukaz",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "sk-driving-licence",
+    "country": "SK",
+    "kind": "driving_licence",
+    "name": "Slovakia Driving Licence",
+    "nativeName": "Vodičský preukaz",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "sk-passport-page",
+    "country": "SK",
+    "kind": "passport_page",
+    "name": "Slovakia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "si-national-id",
+    "country": "SI",
+    "kind": "national_id",
+    "name": "Slovenian Identity Card",
+    "nativeName": "Osebna izkaznica",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "si-driving-licence",
+    "country": "SI",
+    "kind": "driving_licence",
+    "name": "Slovenian Driving Licence",
+    "nativeName": "Vozniško dovoljenje",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "EU ID-1 driving licence (credit-card style)."
+  },
+  {
+    "id": "si-passport-page",
+    "country": "SI",
+    "kind": "passport_page",
+    "name": "Slovenia Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "za-national-id",
+    "country": "ZA",
+    "kind": "national_id",
+    "name": "South African Smart ID Card",
+    "nativeName": "Smart ID Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Polycarbonate smart card introduced 2013; source gives 85.6 mm x 53.98 mm, thickness 0.76 mm. The older green ID book is excluded because its size is not reliably documented."
+  },
+  {
+    "id": "za-passport-page",
+    "country": "ZA",
+    "kind": "passport_page",
+    "name": "South African Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "kr-national-id",
+    "country": "KR",
+    "kind": "national_id",
+    "name": "South Korean Resident Registration Card",
+    "nativeName": "주민등록증",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Enforcement Decree of the Resident Registration Act specifies 8.6 x 5.4 cm (86 x 54 mm); the plastic card follows ISO/IEC 7810 ID-1 (85.60 x 53.98 mm)."
+  },
+  {
+    "id": "kr-passport-page",
+    "country": "KR",
+    "kind": "passport_page",
+    "name": "South Korean Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "es-national-id",
+    "country": "ES",
+    "kind": "national_id",
+    "name": "Spanish National Identity Card",
+    "nativeName": "Documento Nacional de Identidad",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "es-driving-licence",
+    "country": "ES",
+    "kind": "driving_licence",
+    "name": "Spain Driving Licence",
+    "nativeName": "Permiso de conducir",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "es-passport-page",
+    "country": "ES",
+    "kind": "passport_page",
+    "name": "Spain Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "lk-passport-page",
+    "country": "LK",
+    "kind": "passport_page",
+    "name": "Sri Lankan Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "se-national-id",
+    "country": "SE",
+    "kind": "national_id",
+    "name": "Swedish Identity Card",
+    "nativeName": "Nationellt id-kort",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "se-driving-licence",
+    "country": "SE",
+    "kind": "driving_licence",
+    "name": "Swedish Driving Licence",
+    "nativeName": "Körkort",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "EU ID-1 driving licence (credit-card style)."
+  },
+  {
+    "id": "se-passport-page",
+    "country": "SE",
+    "kind": "passport_page",
+    "name": "Sweden Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "ch-national-id",
+    "country": "CH",
+    "kind": "national_id",
+    "name": "Swiss Identity Card",
+    "nativeName": "Identitätskarte",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2
+  },
+  {
+    "id": "ch-driving-licence",
+    "country": "CH",
+    "kind": "driving_licence",
+    "name": "Swiss Driving Licence",
+    "nativeName": "Führerausweis",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit-card format."
+  },
+  {
+    "id": "ch-health-card",
+    "country": "CH",
+    "kind": "health_card",
+    "name": "Swiss Health Insurance Card",
+    "nativeName": "Versichertenkarte",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Credit-card format."
+  },
+  {
+    "id": "ch-passport-page",
+    "country": "CH",
+    "kind": "passport_page",
+    "name": "Switzerland Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "tw-national-id",
+    "country": "TW",
+    "kind": "national_id",
+    "name": "Taiwan National Identification Card",
+    "nativeName": "國民身分證",
+    "sizeMM": {
+      "w": 85.7,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Ministry of Interior: laminated card is 85.7 x 54 mm (inner paper card 79.7 x 48 mm), described as conforming to ID-1."
+  },
+  {
+    "id": "tw-driving-licence",
+    "country": "TW",
+    "kind": "driving_licence",
+    "name": "Taiwan Driving Licence",
+    "nativeName": "駕駛執照",
+    "sizeMM": {
+      "w": 85,
+      "h": 60
+    },
+    "sides": 2,
+    "note": "No official dimensions are published; commonly measured at about 85 x 60 mm, i.e. about 6 mm taller than ID-1."
+  },
+  {
+    "id": "tw-health-card",
+    "country": "TW",
+    "kind": "health_card",
+    "name": "Taiwan National Health Insurance Card",
+    "nativeName": "全民健康保險卡",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "ID-1 card, same size as a credit card (third-party reference; NHIA does not publish a size table)."
+  },
+  {
+    "id": "tw-passport-page",
+    "country": "TW",
+    "kind": "passport_page",
+    "name": "Taiwan Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "th-national-id",
+    "country": "TH",
+    "kind": "national_id",
+    "name": "Thai National Identity Card",
+    "nativeName": "บัตรประจำตัวประชาชน",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Department of Provincial Administration: ISO standard card 5.4 cm x 8.6 cm, 0.76 mm thick (ID-1). Recorded at nominal ID-1; the source rounds to 86 x 54 mm."
+  },
+  {
+    "id": "th-passport-page",
+    "country": "TH",
+    "kind": "passport_page",
+    "name": "Thai Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "tn-national-id",
+    "country": "TN",
+    "kind": "national_id",
+    "name": "Tunisian National Identity Card",
+    "nativeName": "Carte nationale d'identité",
+    "sizeMM": {
+      "w": 86,
+      "h": 54
+    },
+    "sides": 2,
+    "note": "Decree 93-717 (JORT) specifies polycarbonate card 8.6 cm long by 5.4 cm wide (86 x 54 mm)."
+  },
+  {
+    "id": "tn-passport-page",
+    "country": "TN",
+    "kind": "passport_page",
+    "name": "Tunisian Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "tr-national-id",
+    "country": "TR",
+    "kind": "national_id",
+    "name": "Turkish Identity Card",
+    "nativeName": "T.C. Kimlik Kartı",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Biometric card in ISO/IEC 7810 ID-1 (credit card) size; replaced the old 7 x 9 cm cards from 2017."
+  },
+  {
+    "id": "tr-passport-page",
+    "country": "TR",
+    "kind": "passport_page",
+    "name": "Turkish Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ug-national-id",
+    "country": "UG",
+    "kind": "national_id",
+    "name": "Ugandan National Identity Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "World Bank ID4D diagnostic states the NID card is polycarbonate, of ISO 7810 format with an ICAO 9303 MRZ (ID-1, 85.6 x 53.98 mm)."
+  },
+  {
+    "id": "ug-passport-page",
+    "country": "UG",
+    "kind": "passport_page",
+    "name": "Ugandan Passport Photo Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "Standard ICAO Doc 9303 TD3 (ISO/IEC 7810 ID-3) booklet data page, portrait 88 x 125 mm; not separately measured for this country."
+  },
+  {
+    "id": "ua-national-id",
+    "country": "UA",
+    "kind": "national_id",
+    "name": "Ukrainian Identity Card",
+    "nativeName": "Паспорт громадянина України",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Plastic ID-1 card (introduced 2016)."
+  },
+  {
+    "id": "ua-driving-licence",
+    "country": "UA",
+    "kind": "driving_licence",
+    "name": "Ukrainian Driving Licence",
+    "nativeName": "Посвідчення водія",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Plastic ID-1 card (85.6 x 53.98 mm)."
+  },
+  {
+    "id": "ua-passport-page",
+    "country": "UA",
+    "kind": "passport_page",
+    "name": "Ukraine Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "ae-passport-page",
+    "country": "AE",
+    "kind": "passport_page",
+    "name": "United Arab Emirates Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "gb-driving-licence",
+    "country": "GB",
+    "kind": "driving_licence",
+    "name": "UK Driving Licence",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Photocard licence (ID-1); older paper licences are not card format."
+  },
+  {
+    "id": "gb-passport-page",
+    "country": "GB",
+    "kind": "passport_page",
+    "name": "UK Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ID-3 passport booklet data page, shown portrait (width x height)."
+  },
+  {
+    "id": "us-driving-licence",
+    "country": "US",
+    "kind": "driving_licence",
+    "name": "United States Driver's Licence or State ID",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "AAMVA DL/ID Card Design Standard: physical characteristics and dimensions shall conform to ISO/IEC 7810 (ID-1, 3.370 x 2.125 in). Covers state driver's licences and state ID cards, including REAL ID. No national ID card is issued in the US."
+  },
+  {
+    "id": "us-residence-permit",
+    "country": "US",
+    "kind": "residence_permit",
+    "name": "United States Permanent Resident Card (Green Card)",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Form I-551, credit-card-sized plastic card using the ICAO TD1 (ID-1) layout."
+  },
+  {
+    "id": "us-passport-card",
+    "country": "US",
+    "kind": "passport_card",
+    "name": "United States Passport Card",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "U.S. State Department: 'Same as a credit card' (ISO/IEC 7810 ID-1, 3.370 x 2.125 in)."
+  },
+  {
+    "id": "us-passport-page",
+    "country": "US",
+    "kind": "passport_page",
+    "name": "United States Passport (Details Page)",
+    "sizeMM": {
+      "w": 88.9,
+      "h": 127
+    },
+    "sides": 1,
+    "note": "U.S. State Department lists the passport book as 5 in x 3 1/2 in (127 x 88.9 mm). ICAO ID-3 nominal data page is 125 x 88 mm; the U.S. booklet is slightly wider."
+  },
+  {
+    "id": "uy-passport-page",
+    "country": "UY",
+    "kind": "passport_page",
+    "name": "Uruguayan Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "uz-passport-page",
+    "country": "UZ",
+    "kind": "passport_page",
+    "name": "Uzbekistani Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  },
+  {
+    "id": "ve-passport-page",
+    "country": "VE",
+    "kind": "passport_page",
+    "name": "Venezuelan Passport (Details Page)",
+    "nativeName": "Pasaporte",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "PRADO lists 88 x 125 mm."
+  },
+  {
+    "id": "vn-national-id",
+    "country": "VN",
+    "kind": "national_id",
+    "name": "Vietnamese Citizen Identity Card",
+    "nativeName": "Căn cước công dân",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "Ministry of Public Security circular: 85.6 mm long x 53.98 mm wide x 0.76 mm thick, 3.18 mm corner radius (ISO/IEC 7810 ID-1)."
+  },
+  {
+    "id": "vn-driving-licence",
+    "country": "VN",
+    "kind": "driving_licence",
+    "name": "Vietnamese Driving Licence",
+    "nativeName": "Giấy phép lái xe",
+    "sizeMM": {
+      "w": 85.6,
+      "h": 53.98
+    },
+    "sides": 2,
+    "note": "PET card 85.6 x 53.98 x 0.76 mm (ICAO ID-1), per the new specimen rules effective 1 March 2025."
+  },
+  {
+    "id": "vn-passport-page",
+    "country": "VN",
+    "kind": "passport_page",
+    "name": "Vietnamese Passport Data Page",
+    "sizeMM": {
+      "w": 88,
+      "h": 125
+    },
+    "sides": 1,
+    "note": "ICAO Doc 9303 TD3 (ID-3) data page; 125 x 88 mm recorded as 88 x 125 mm portrait."
+  }
+]

@@ -8,15 +8,24 @@ import type {
   PageOrientation,
   DocSide,
   SideEdit,
+  SizeMM,
 } from "./types";
-import { DOC_PRESETS, defaultLayout, naturalOrientation, PAGE_SIZE_DEFS, resolveDocSize } from "./presets";
+import { CUSTOM_PRESET, DOC_PRESETS, defaultLayout, naturalOrientation, PAGE_SIZE_DEFS, resolveDocSize } from "./presets";
+import { ID_DOCUMENTS, isKnownRegion, loadRegionPreference, saveRegionPreference } from "./catalogue";
 import { mmToCssPx, mmToPt } from "./types";
 
 type Store = AppState & {
   /** Highest step reached in this workflow; earlier steps stay clickable. */
   furthestStepIndex: number;
+  /**
+   * Country/region chosen for the document list: an ISO code, "all", or null
+   * while nothing has been chosen yet (first launch). Kept on the device.
+   */
+  region: string | null;
   actions: {
     setStep: (step: AppState["step"]) => void;
+    /** Chooses the country/region ("all" or an ISO code) and remembers it. */
+    setRegion: (region: string) => void;
     setLayout: (patch: Partial<LayoutState>) => void;
     addSide: (side: Omit<DocSide, "id">) => void;
     updateSide: (id: string, patch: Partial<DocSide>) => void;
@@ -25,7 +34,8 @@ type Store = AppState & {
     updateSideEdit: (id: string, patch: Partial<SideEdit>) => void;
     autoArrange: () => void;
     clearSides: () => void;
-    setPreset: (preset: DocPreset | null) => void;
+    /** Chooses a preset, optionally with the custom size to use (for the Custom preset). */
+    setPreset: (preset: DocPreset | null, customSizeMM?: SizeMM) => void;
     setDocOrientation: (orientation: DocOrientation) => void;
     setPageSize: (size: PageSize, orientation?: PageOrientation) => void;
     setPageOrientation: (orientation: PageOrientation) => void;
@@ -52,7 +62,7 @@ export function arrangeSides(
   presetOverride?: DocPreset | null
 ): DocSide[] {
   const preset = presetOverride === undefined ? layout.preset : presetOverride;
-  if (!preset && !layout.useCustom) return layout.sides;
+  if (!preset) return layout.sides;
 
   const page = PAGE_SIZE_DEFS[layout.pageSize];
   if (!page) return layout.sides;
@@ -114,6 +124,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [furthestStepIndex, setFurthestStepIndex] = useState(0);
   const [layout, setLayoutState] = useState<LayoutState>(defaultLayout("A4", "portrait"));
   const [activeSideId, setActiveSideId] = useState<string | null>(null);
+  const [region, setRegionState] = useState<string | null>(() => loadRegionPreference());
   const stepRef = useRef(step);
   stepRef.current = step;
 
@@ -134,26 +145,47 @@ export function AppProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
-  const setPreset = useCallback((preset: DocPreset | null) => {
+  const setPreset = useCallback((preset: DocPreset | null, customSizeMM?: SizeMM) => {
     setLayoutState((prev) => {
-      const baseSize = preset?.id === "custom" ? prev.customSizeMM : preset?.sizeMM;
+      // The custom size is set in the same update so the sides are arranged
+      // for the new footprint, not the previous one.
+      const nextCustom = customSizeMM ?? prev.customSizeMM;
+      const baseSize = preset?.id === CUSTOM_PRESET.id ? nextCustom : preset?.sizeMM;
       const next: LayoutState = {
         ...prev,
         preset,
-        useCustom: preset ? preset.id === "custom" : false,
+        customSizeMM: nextCustom,
         docOrientation: baseSize ? naturalOrientation(baseSize) : prev.docOrientation,
       };
       return { ...next, sides: arrangeSides(next, preset) };
     });
   }, []);
 
+  const setRegion = useCallback(
+    (next: string) => {
+      const value = isKnownRegion(next) ? next : "all";
+      if (region === null && value !== "all") {
+        // The first region choice (on the Import page) also starts with that
+        // region's main card, so the Layout step opens on the right document.
+        // Later filter changes leave the selected document alone.
+        const inRegion = ID_DOCUMENTS.filter((p) => p.country === value);
+        const pick = inRegion.find((p) => p.category === "id_card") ?? inRegion[0];
+        if (pick) setPreset(pick);
+      }
+      setRegionState(value);
+      saveRegionPreference(value);
+    },
+    [region, setPreset]
+  );
+
   const setDocOrientation = useCallback((orientation: DocOrientation) => {
     setLayoutState((prev) => {
-      const customSizeMM = prev.useCustom
-        ? naturalOrientation(prev.customSizeMM) === orientation
-          ? prev.customSizeMM
-          : { w: prev.customSizeMM.h, h: prev.customSizeMM.w }
-        : prev.customSizeMM;
+      const customSizeMM =
+        prev.preset?.id === CUSTOM_PRESET.id
+          ? naturalOrientation(prev.customSizeMM) === orientation
+            ? prev.customSizeMM
+            : { w: prev.customSizeMM.h, h: prev.customSizeMM.w }
+          : prev.customSizeMM;
       const next: LayoutState = { ...prev, docOrientation: orientation, customSizeMM };
       return { ...next, sides: arrangeSides(next) };
     });
@@ -268,6 +300,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const actions = useMemo(
     () => ({
       setStep,
+      setRegion,
       setLayout,
       addSide,
       updateSide,
@@ -288,6 +321,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       prevStep,
     }),
     [
+      setRegion,
       setLayout,
       addSide,
       updateSide,
@@ -309,8 +343,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo<Store>(
-    () => ({ step, furthestStepIndex, activeSideId, layout, actions }),
-    [step, furthestStepIndex, activeSideId, layout, actions]
+    () => ({ step, furthestStepIndex, activeSideId, layout, region, actions }),
+    [step, furthestStepIndex, activeSideId, layout, region, actions]
   );
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

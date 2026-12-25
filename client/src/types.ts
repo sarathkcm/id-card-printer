@@ -8,14 +8,53 @@ export interface PageSizeDef {
   heightMM: number;
 }
 
+export interface SizeMM {
+  w: number;
+  h: number;
+}
+
+export type DocCategory = "id_card" | "passport" | "full_page" | "custom";
+
+/** Document types in config/document-kinds.json. */
+export type DocKind =
+  | "national_id"
+  | "driving_licence"
+  | "voter_id"
+  | "health_card"
+  | "tax_card"
+  | "residence_permit"
+  | "pension_card"
+  | "student_id"
+  | "employee_id"
+  | "ration_card"
+  | "bank_card"
+  | "passport_card"
+  | "passport_page"
+  | "full_page"
+  | "other";
+
+/** Translations keyed by language code from config/languages.json. */
+export type LocalizedNames = Partial<Record<string, string>> & { en: string };
+
 export interface DocPreset {
   id: string;
   name: string;
-  category: "id_card" | "passport" | "full_page" | "custom";
-  rank: number;
-  sizeMM: { w: number; h: number };
+  category: DocCategory;
+  /** Set on catalogue entries: the kind of document and its ISO 3166-1 country or region. */
+  kind?: DocKind;
+  country?: string | null;
+  nativeName?: string;
+  /** Names for this document that override the kind and country names. */
+  names?: LocalizedNames;
+  /** Short remark from the catalogue, such as "varies by state". */
+  note?: string;
+  /** Featured presets sort first; the rest follow by country and kind. */
+  rank?: number;
+  sizeMM: SizeMM;
   defaultSides: number;
   multiSide: boolean;
+  /** Set on presets made from a saved custom-size template. */
+  templateId?: string;
 }
 
 export interface SideEdit {
@@ -48,7 +87,6 @@ export interface LayoutState {
   pageOrientation: PageOrientation;
   preset: DocPreset | null;
   customSizeMM: { w: number; h: number };
-  useCustom: boolean;
   /** Orientation of the document itself (swaps its width/height, not the sheet). */
   docOrientation: DocOrientation;
   sides: DocSide[];

@@ -1,18 +1,25 @@
 {
   "name": "ID Card Printer",
   "short_name": "ID Printer",
-  "description": "Print scanned ID documents at exact physical dimensions — offline PWA",
+  "description": "Print paper copies of scanned ID cards and documents at their exact physical size. Works offline, and nothing is uploaded.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#4f46e5",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/vite.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

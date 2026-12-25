@@ -1,10 +1,13 @@
 // Service Worker for ID Card Printer — offline-first PWA
-const CACHE_NAME = "idcardprinter-v2";
+// Bump the version when files in ASSETS change so installed apps refresh.
+const CACHE_NAME = "idcardprinter-v3";
 const ASSETS = [
   "/",
   "/index.html",
   "/manifest.json",
-  "/vite.svg",
+  "/icon-192.png",
+  "/icon-512.png",
+  "/apple-touch-icon.png",
 ];
 
 // Assets are added to the cache at install time by the build step via a
