@@ -1,7 +1,8 @@
 import { useApp } from "../store";
 import type { AppState } from "../types";
-import { RotateCcw } from "lucide-react";
+import { HelpCircle, RotateCcw } from "lucide-react";
 import { confirmDialog } from "./Dialogs";
+import { openHelpDialog } from "./HelpAbout";
 
 const STEPS: { id: AppState["step"]; label: string }[] = [
   { id: "import", label: "Import" },
@@ -102,6 +103,16 @@ export function StepHeader() {
           <span className="w-2 h-2 rounded-full bg-indigo-500" />
           {layout.pageSize.replace("_", " ")} • {layout.pageOrientation}
         </span>
+        <button
+          type="button"
+          onClick={() => void openHelpDialog()}
+          className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-medium text-slate-600 hover:bg-slate-50 hover:border-slate-400 transition"
+          title="Help and about"
+          aria-label="Help and about"
+        >
+          <HelpCircle className="w-3.5 h-3.5" />
+          <span className="hidden sm:inline">Help</span>
+        </button>
         <button
           type="button"
           onClick={startFresh}

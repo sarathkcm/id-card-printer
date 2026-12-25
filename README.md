@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/sarathkcm/id-card-printer/actions/workflows/ci.yml/badge.svg)](https://github.com/sarathkcm/id-card-printer/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/sarathkcm/id-card-printer)](https://github.com/sarathkcm/id-card-printer/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Print paper copies of scanned ID cards and documents at their exact physical size, on your own computer. Nothing is uploaded.
 
@@ -24,6 +25,7 @@ The tools I found for this were random browser-based tools, and I did not want t
 - Arranges front and back on A4, US Letter or A3. Drag sides to exact positions, auto-arrange them, spread them over several pages, and switch on cut guides that stay out of the printout.
 - Prints at 100%, or exports a PDF at the same exact dimensions.
 - Works offline and ships without a bundled browser. The desktop app uses the system webview (WKWebView, WebView2 or WebKitGTK), so the download is about 13 MB.
+- Has a **Help & about** panel behind the Help button in the header: a recap of the steps, the 100% print tip, privacy facts, the version and licence. A small "Made with ♥ by Sarath KCM" sits in the footer bar.
 
 ## Screenshots
 
@@ -222,3 +224,7 @@ src-tauri/        Tauri desktop shell, permissions and icons
 - All processing happens on the device. There is no server and no telemetry.
 - Local desktop builds are unsigned. For distribution, sign and notarize the app.
 - The web build registers a service worker. The desktop app does not, and uses native save and print dialogs instead.
+
+## License
+
+[MIT](LICENSE) © Sarath KCM

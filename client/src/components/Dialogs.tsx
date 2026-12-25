@@ -1,16 +1,19 @@
 /**
- * In-app dialogs: a password prompt, a yes/no confirm and a notice.
+ * In-app dialogs: a password prompt, a yes/no confirm, a notice and an info
+ * dialog with custom content (Help & about).
  *
  * The desktop shell's webviews (WKWebView and WebKitGTK) do not implement
  * window.alert, window.confirm or window.prompt, so those calls silently do
  * nothing there. Every dialog in the app goes through this host instead.
  *
  * Usage: await confirmDialog({ ... }), await promptPassword({ ... }),
- * await messageDialog({ ... }). Mount <DialogHost /> once, near the app root.
+ * await messageDialog({ ... }), await infoDialog({ ... }).
+ * Mount <DialogHost /> once, near the app root.
  */
 
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
-import { AlertTriangle, Eye, EyeOff, KeyRound, Loader2 } from "lucide-react";
+import type { ReactNode } from "react";
+import { AlertTriangle, Eye, EyeOff, Info, KeyRound, Loader2 } from "lucide-react";
 
 type PasswordRequest = {
   kind: "password";
@@ -40,7 +43,18 @@ type MessageRequest = {
   resolve: () => void;
 };
 
-type DialogRequest = PasswordRequest | ConfirmRequest | MessageRequest;
+/** A dialog with arbitrary content and one Done button. */
+type CustomRequest = {
+  kind: "custom";
+  title: string;
+  body?: string;
+  content: ReactNode;
+  confirmLabel: string;
+  wide: boolean;
+  resolve: () => void;
+};
+
+type DialogRequest = PasswordRequest | ConfirmRequest | MessageRequest | CustomRequest;
 type ActiveDialog = { request: DialogRequest; id: number };
 
 let active: ActiveDialog | null = null;
@@ -84,6 +98,9 @@ function settle(result?: unknown, error?: unknown) {
       case "message":
         request.resolve();
         break;
+      case "custom":
+        request.resolve();
+        break;
     }
   }
   showNext();
@@ -120,6 +137,30 @@ export function messageDialog(options: { title: string; body?: string }): Promis
     queue.push({
       id: ++nextId,
       request: { kind: "message", title: options.title, body: options.body, resolve },
+    });
+    showNext();
+  });
+}
+
+/** Shows a dialog with arbitrary content and a single button (default "Done"). */
+export function infoDialog(options: {
+  title: string;
+  content: ReactNode;
+  confirmLabel?: string;
+  /** A slightly wider dialog, for content with sections. */
+  wide?: boolean;
+}): Promise<void> {
+  return new Promise<void>((resolve) => {
+    queue.push({
+      id: ++nextId,
+      request: {
+        kind: "custom",
+        title: options.title,
+        content: options.content,
+        confirmLabel: options.confirmLabel ?? "Done",
+        wide: options.wide ?? false,
+        resolve,
+      },
     });
     showNext();
   });
@@ -281,6 +322,14 @@ function DialogFrame({ request }: { request: DialogRequest }) {
     </button>
   );
 
+  const isInfo = request.kind === "custom";
+  const iconTone =
+    request.kind === "password" || isInfo
+      ? "bg-indigo-100 text-indigo-600"
+      : request.kind === "confirm" && request.danger
+        ? "bg-red-100 text-red-600"
+        : "bg-amber-100 text-amber-600";
+
   return (
     <div className="no-print fixed inset-0 z-50 flex items-center justify-center p-4">
       <div
@@ -294,20 +343,14 @@ function DialogFrame({ request }: { request: DialogRequest }) {
         aria-modal="true"
         aria-labelledby={titleId}
         aria-describedby={request.body ? bodyId : undefined}
-        className="relative w-full max-w-md bg-white rounded-2xl border border-slate-200 shadow-2xl p-6"
+        className={`relative w-full ${isInfo && request.wide ? "max-w-lg" : "max-w-md"} bg-white rounded-2xl border border-slate-200 shadow-2xl p-6`}
       >
         <div className="flex items-start gap-3">
-          <div
-            className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
-              request.kind === "password"
-                ? "bg-indigo-100 text-indigo-600"
-                : request.kind === "confirm" && request.danger
-                  ? "bg-red-100 text-red-600"
-                  : "bg-amber-100 text-amber-600"
-            }`}
-          >
+          <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${iconTone}`}>
             {request.kind === "password" ? (
               <KeyRound className="w-5 h-5" />
+            ) : isInfo ? (
+              <Info className="w-5 h-5" />
             ) : (
               <AlertTriangle className="w-5 h-5" />
             )}
@@ -321,6 +364,12 @@ function DialogFrame({ request }: { request: DialogRequest }) {
           <p id={bodyId} className="mt-3 text-sm text-slate-600 leading-relaxed">
             {request.body}
           </p>
+        )}
+
+        {isInfo && (
+          <div className="mt-4 max-h-[65vh] overflow-y-auto pr-1 text-sm leading-relaxed text-slate-600">
+            {request.content}
+          </div>
         )}
 
         {request.kind === "password" && (
@@ -397,15 +446,15 @@ function DialogFrame({ request }: { request: DialogRequest }) {
             )}
             <button
               type="button"
-              data-autofocus={request.kind === "message" || !request.danger ? true : undefined}
-              onClick={() => close(request.kind !== "message")}
+              data-autofocus={request.kind === "confirm" && request.danger ? undefined : true}
+              onClick={() => close(request.kind === "confirm")}
               className={`px-4 py-2 rounded-lg text-sm font-semibold text-white ${
                 request.kind === "confirm" && request.danger
                   ? "bg-red-600 hover:bg-red-700"
                   : "bg-indigo-600 hover:bg-indigo-700"
               }`}
             >
-              {request.kind === "confirm" ? request.confirmLabel : "OK"}
+              {request.kind === "confirm" ? request.confirmLabel : isInfo ? request.confirmLabel : "OK"}
             </button>
           </div>
         )}

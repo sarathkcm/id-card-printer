@@ -1,9 +1,10 @@
 {
   "name": "id-card-printer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Print paper copies of scanned ID cards and documents at their exact physical size. Works offline; nothing is uploaded.",
   "author": "Sarath KCM",
+  "license": "MIT",
   "homepage": "https://sarathkcm.github.io/id-card-printer/",
   "repository": {
     "type": "git",
