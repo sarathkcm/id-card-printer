@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ID Card Printer · print paper copies of ID cards at their real size</title>
+    <meta
+      name="description"
+      content="Turn photos, scans and PDFs of ID cards into paper copies at their exact size. Free, works offline, and nothing is uploaded. For macOS, Windows and Linux."
+    />
+    <link rel="canonical" href="https://sarathkcm.github.io/id-card-printer/" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0f14" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ID Card Printer" />
+    <meta property="og:title" content="ID Card Printer · print paper copies of ID cards at their real size" />
+    <meta
+      property="og:description"
+      content="Turn photos, scans and PDFs of ID cards into paper copies at their exact size. Free, works offline, and nothing is uploaded."
+    />
+    <meta property="og:url" content="https://sarathkcm.github.io/id-card-printer/" />
+    <meta property="og:image" content="https://sarathkcm.github.io/id-card-printer/screenshots/layout.jpg" />
+    <meta property="og:image:alt" content="The ID Card Printer layout screen with a specimen ID card placed on an A4 sheet." />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="assets/style.css" />
+    <script>
+      // Pick the theme before first paint so the page does not flash the wrong one.
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem("idcp-theme");
+        } catch (e) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme =
+            window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img src="assets/icon.png" width="32" height="32" alt="" />
+          <span>ID Card Printer</span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#why">Why</a>
+          <a href="#how">How it works</a>
+          <a href="#sizes">Sizes</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#download">Download</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+          <a class="icon-btn" href="https://github.com/sarathkcm/id-card-printer" aria-label="ID Card Printer on GitHub" title="Source on GitHub">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+              <path d="M9 18c-4.51 2-5-2-7-2" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================================================================ hero -->
+      <section class="hero" id="top">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span>Free</span><span>Works offline</span><span>macOS, Windows, Linux</span></p>
+            <h1>Print ID card copies at their real size.</h1>
+            <p class="lede">
+              ID Card Printer turns photos, scans and PDFs of ID cards into paper copies you can cut out. Every size
+              is worked out in millimetres and printed at 100%, and it runs on your own computer, so your documents
+              never leave it.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary btn-lg" id="hero-download" href="#download">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" x2="12" y1="15" y2="3" />
+                </svg>
+                <span class="btn-text">
+                  <span class="btn-label">Choose your download</span>
+                  <span class="btn-meta">macOS, Windows or Linux</span>
+                </span>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+            </div>
+            <ul class="hero-points">
+              <li>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                No account, no ads, no tracking
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Password-protected PDFs supported
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Names in 24<!-- count:languages --> languages
+              </li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <figure class="shot">
+              <img
+                src="screenshots/layout.jpg"
+                width="1600"
+                height="1000"
+                alt="The ID Card Printer layout screen: front and back of a specimen ID card placed on an A4 sheet with cut guides."
+                fetchpriority="high"
+              />
+            </figure>
+            <span class="spec-chip spec-chip-a" aria-hidden="true">85.6 × 53.98 mm</span>
+            <span class="spec-chip spec-chip-b" aria-hidden="true">A4 · 100%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= why -->
+      <section class="section" id="why">
+        <div class="wrap narrow">
+          <div class="note-card">
+            <p class="kicker">Why I built this</p>
+            <h2>I wanted a privacy-focused way to print ID copies.</h2>
+            <div class="prose">
+              <p>A scanned ID card is just an image. Printing it the usual way scales it to fit the page, so the copy comes out the wrong size.</p>
+              <p>
+                The tools I found for this were random browser-based tools, and I did not want to open my ID card in one
+                of those. So I built something that runs on my own computer instead. Nothing is uploaded, there is no
+                account, and it works with the network switched off.
+              </p>
+            </div>
+            <p class="byline">
+              <img src="assets/icon.png" width="30" height="30" alt="" />
+              <span>Built by <a href="https://github.com/sarathkcm">Sarath KCM</a></span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= how -->
+      <section class="section section-alt" id="how">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">How it works</p>
+            <h2>Four steps from scan to paper copy</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <figure class="shot step-shot">
+                <img src="screenshots/import.jpg" width="1600" height="1000" loading="lazy" alt="The import screen with two scanned sides, front and back, ready to edit." />
+              </figure>
+              <div class="step-copy">
+                <span class="step-num" aria-hidden="true">1</span>
+                <h3>Import</h3>
+                <p>Add the front and back of the card as photos, scans or a PDF. Password-protected PDFs ask for their password right here.</p>
+              </div>
+            </li>
+            <li class="step">
+              <figure class="shot step-shot">
+                <img src="screenshots/edit.jpg" width="1600" height="1000" loading="lazy" alt="The edit screen showing a specimen card with crop, rotate and brightness controls." />
+              </figure>
+              <div class="step-copy">
+                <span class="step-num" aria-hidden="true">2</span>
+                <h3>Edit</h3>
+                <p>Crop each side closely to its edges, straighten a tilted scan, and adjust brightness and contrast.</p>
+              </div>
+            </li>
+            <li class="step">
+              <figure class="shot step-shot">
+                <img src="screenshots/layout.jpg" width="1600" height="1000" loading="lazy" alt="The layout screen: front and back placed side by side on A4 at 10 mm from the top left corner." />
+              </figure>
+              <div class="step-copy">
+                <span class="step-num" aria-hidden="true">3</span>
+                <h3>Layout</h3>
+                <p>Pick the region and the document, choose the paper, then place the sides on the sheet. Or let auto-arrange do it for you.</p>
+              </div>
+            </li>
+            <li class="step">
+              <figure class="shot step-shot">
+                <img src="screenshots/preview.jpg" width="1600" height="1000" loading="lazy" alt="The print preview listing the page size, card size and 100% print scale." />
+              </figure>
+              <div class="step-copy">
+                <span class="step-num" aria-hidden="true">4</span>
+                <h3>Print</h3>
+                <p>Check the preview, then print at 100% or export a PDF at the same dimensions. Cut the copy out and it is the size of the original.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ features -->
+      <section class="section" id="features">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">What it does</p>
+            <h2>A small app that cares about the details</h2>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></svg>
+              </div>
+              <h3>Exact size, in millimetres</h3>
+              <p>Pick a document or type your own size. Positions and footprints are calculated in millimetres, so a card that is 85.60 mm wide prints 85.60 mm wide.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>
+              </div>
+              <h3>Photos, scans and PDFs</h3>
+              <p>Drop in JPG or PNG images, or multi-page PDFs. Password-protected PDFs such as e-Aadhaar and e-PAN open with a password prompt inside the app.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14" /><path d="M18 22V8a2 2 0 0 0-2-2H2" /></svg>
+              </div>
+              <h3>Tidy up the scan</h3>
+              <p>Crop with corner handles, rotate, flip, fix a tilted scan with de-skew, and adjust brightness and contrast until the copy reads clearly.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg>
+              </div>
+              <h3>Sizes from around the world</h3>
+              <p>262<!-- count:documents --> documents from 106<!-- count:countries --> countries and regions, with names in 24<!-- count:languages --> languages. Pick your region when you start; the region dropdown above the document list switches it, or shows every country and region.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg>
+              </div>
+              <h3>Lay out the sheet</h3>
+              <p>Place front and back at exact positions on A4, US Letter or A3, auto-arrange them, spread them over several pages, and switch on cut guides that stay out of the printout.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9" /><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><rect width="12" height="8" x="6" y="14" /></svg>
+              </div>
+              <h3>Print or export a PDF</h3>
+              <p>Print at 100% from the app, or export a PDF at the same exact dimensions to print later or somewhere else.</p>
+            </article>
+          </div>
+
+          <div class="split" id="pdfs">
+            <div class="split-copy">
+              <p class="kicker">Locked PDFs</p>
+              <h3>Password-protected PDFs open inside the app</h3>
+              <p>e-Aadhaar, e-PAN and other official downloads arrive locked. ID Card Printer notices when a PDF needs a password, asks for it, and opens the file in memory. The password is never saved.</p>
+              <p>When the file name looks like an e-Aadhaar or e-PAN download, the prompt reminds you of the usual password format.</p>
+            </div>
+            <figure class="shot">
+              <img
+                src="screenshots/password.jpg"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="The password prompt in ID Card Printer: a locked PDF's name, a password field and the message that the previous password did not work."
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================================================== sizes -->
+      <section class="section section-alt" id="sizes">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Sizes</p>
+            <h2>Documents it already knows</h2>
+            <p class="lede">Every size is in millimetres. Switch any document between portrait and landscape, or type a size of your own.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th scope="col">Document</th><th scope="col">Size (mm)</th><th scope="col" class="sides">Sides</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Aadhaar Card</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>PAN Card</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>Voter ID / EPIC Card (portrait)</td><td class="num">53.98 × 85.60</td><td class="sides">2</td></tr>
+                <tr><td>Driving Licence (smart card)</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>Passport (details page)</td><td class="num">88 × 125</td><td class="sides">1</td></tr>
+                <tr><td>Ayushman Bharat / ABHA Card</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>Ration Card (NFSA)</td><td class="num">105 × 148</td><td class="sides">2</td></tr>
+                <tr><td>Pensioner / Senior Citizen Card</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>School / College / Employee ID</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>Credit card (CR80)</td><td class="num">85.60 × 53.98</td><td class="sides">2</td></tr>
+                <tr><td>Full page document</td><td class="num">210 × 297</td><td class="sides">1</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="sizes-note">
+            <article class="card">
+              <h3>Sizes from around the world</h3>
+              <p>
+                Alongside these, the app comes with 262<!-- count:documents --> documents from 106<!-- count:countries --> countries and regions:
+                national ID cards, driving licences, passport pages and more. Each one carries its own measurements,
+                and the picker shows names in 24<!-- count:languages --> languages. Search in whichever language you like.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Your own sizes and templates</h3>
+              <p>
+                Type any width and height in millimetres for something that is not in the list. Give the size a name
+                and save it as a template, and it stays in the picker on your device for next time.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================= privacy -->
+      <section class="section" id="privacy">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Privacy</p>
+            <h2>Your documents stay on your computer</h2>
+            <p class="lede">An ID card is the last thing you should upload to a website you found by searching. ID Card Printer is built so there is nowhere for it to go.</p>
+          </div>
+          <div class="cards cards-4">
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01" /><path d="M8.5 16.429a5 5 0 0 1 7 0" /><path d="M5 12.859a10 10 0 0 1 5.17-2.69" /><path d="M19 12.859a10 10 0 0 0-2.007-1.523" /><path d="M2 8.82a15 15 0 0 1 4.177-2.643" /><path d="M22 8.82a15 15 0 0 0-11.288-3.764" /><path d="m2 2 20 20" /></svg>
+              </div>
+              <h3>No internet connection needed</h3>
+              <p>Opening files, cropping, laying out the sheet and exporting the PDF all happen on your device. The app has no server to talk to.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
+              </div>
+              <h3>No account, ads or tracking</h3>
+              <p>There is nothing to sign up for and no analytics. The app ships no trackers and makes no network requests.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18v3c0 .6.4 1 1 1h4v-3h3v-3h2l1.4-1.4a6.5 6.5 0 1 0-4-4Z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg>
+              </div>
+              <h3>Passwords stay in memory</h3>
+              <p>A password is used once to open the PDF and is never written to disk.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+              </div>
+              <h3>Only two permissions</h3>
+              <p>The desktop app asks for a save dialog and permission to write the PDF you export. That is all it can touch.</p>
+            </article>
+          </div>
+          <p class="dl-foot">This page follows the same idea: no cookies, no analytics, and no fonts or scripts loaded from other sites.</p>
+        </div>
+      </section>
+
+      <!-- ============================================================ download -->
+      <section class="section section-alt" id="download">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Download</p>
+            <h2>Get ID Card Printer</h2>
+            <p class="lede">A free desktop app for macOS, Windows and Linux. No account, no ads.</p>
+          </div>
+          <p id="detected-note" hidden></p>
+
+          <div class="downloads">
+            <article class="dl-card" data-os="macos">
+              <div class="dl-head">
+                <div class="dl-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16" /></svg>
+                </div>
+                <div>
+                  <h3>macOS</h3>
+                  <p class="dl-sub">macOS 14 or later · Apple silicon and Intel</p>
+                </div>
+                <span class="badge badge-detected" hidden>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  Detected
+                </span>
+              </div>
+              <a class="btn btn-primary btn-block" href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-macOS-universal.dmg">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></svg>
+                <span class="btn-text">
+                  <span class="btn-label">Download for macOS</span>
+                  <span class="btn-meta">Universal .dmg, macOS 14 or later</span>
+                </span>
+              </a>
+              <details class="install">
+                <summary>First launch notes</summary>
+                <p>Open the .dmg and drag ID Card Printer to Applications. The app is not notarized by Apple yet, so macOS shows a warning the first time you open it.</p>
+                <p>On macOS 14, right-click ID Card Printer in Applications and choose <strong>Open</strong>. On macOS 15 or later, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</p>
+              </details>
+            </article>
+
+            <article class="dl-card" data-os="windows">
+              <div class="dl-head">
+                <div class="dl-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2" /><line x1="8" x2="16" y1="21" y2="21" /><line x1="12" x2="12" y1="17" y2="21" /></svg>
+                </div>
+                <div>
+                  <h3>Windows</h3>
+                  <p class="dl-sub">Windows 10 or 11 · 64-bit</p>
+                </div>
+                <span class="badge badge-detected" hidden>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  Detected
+                </span>
+              </div>
+              <a class="btn btn-primary btn-block" href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Windows-x64-setup.exe">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></svg>
+                <span class="btn-text">
+                  <span class="btn-label">Download for Windows</span>
+                  <span class="btn-meta">.exe installer, 64-bit</span>
+                </span>
+              </a>
+              <p class="dl-alt">
+                Prefer an MSI package?
+                <a href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Windows-x64.msi">Download the .msi</a>
+              </p>
+              <details class="install">
+                <summary>First launch notes</summary>
+                <p>Run the .exe and follow the setup. The installer is not code-signed yet, so SmartScreen may say “Windows protected your PC”. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+              </details>
+            </article>
+
+            <article class="dl-card" data-os="linux">
+              <div class="dl-head">
+                <div class="dl-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5" /><line x1="12" x2="20" y1="19" y2="19" /></svg>
+                </div>
+                <div>
+                  <h3>Linux</h3>
+                  <p class="dl-sub">64-bit x86 · AppImage or .deb</p>
+                </div>
+                <span class="badge badge-detected" hidden>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  Detected
+                </span>
+              </div>
+              <a class="btn btn-primary btn-block" href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Linux-x86_64.AppImage">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></svg>
+                <span class="btn-text">
+                  <span class="btn-label">Download for Linux</span>
+                  <span class="btn-meta">.AppImage, x86_64</span>
+                </span>
+              </a>
+              <p class="dl-alt">
+                On Debian or Ubuntu?
+                <a href="https://github.com/sarathkcm/id-card-printer/releases/latest/download/ID-Card-Printer-Linux-x86_64.deb">Download the .deb</a>
+              </p>
+              <details class="install">
+                <summary>If it won't start</summary>
+                <p>Make the AppImage executable first: <code>chmod +x ID-Card-Printer-Linux-x86_64.AppImage</code>, then run it. The app needs WebKitGTK 4.1, which recent Ubuntu, Debian and Fedora releases include.</p>
+                <p>On Ubuntu 24.04 the AppImage also needs <code>libfuse2</code>; the .deb avoids that.</p>
+              </details>
+            </article>
+          </div>
+
+          <p class="dl-foot">
+            Every release ships with SHA-256 checksums.
+            <a href="https://github.com/sarathkcm/id-card-printer/releases/latest">All downloads and release notes on GitHub</a>
+            · <a href="#source">Build from source</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================= faq -->
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Questions</p>
+            <h2>Good to know</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Why do ID copies print at the wrong size in other apps?</summary>
+              <p>Photo apps and printers scale an image to fit the page by default. ID Card Printer lays the card out at its real size and prints at 100%. In the print dialog, keep the scale at 100% or “Actual size” and turn off “Fit to page”.</p>
+            </details>
+            <details>
+              <summary>What paper should I use?</summary>
+              <p>Plain paper is fine for a copy. Photo paper or thin card stock holds up better in a wallet. Print it, then cut the copy out along the edges.</p>
+            </details>
+            <details>
+              <summary>Where do my documents go?</summary>
+              <p>Nowhere. They are opened, edited and printed on your computer. There is no server, and nothing is uploaded.</p>
+            </details>
+            <details>
+              <summary>Does it work offline?</summary>
+              <p>Yes. The desktop app never needs a connection. The same app also builds as a web app that caches itself after the first visit; you can host that yourself from the repository.</p>
+            </details>
+            <details>
+              <summary>Does it open password-protected PDFs?</summary>
+              <p>Yes. e-Aadhaar, e-PAN and similar PDFs ask for their password inside the app. The password is used to open the file in memory and is not saved.</p>
+            </details>
+            <details>
+              <summary>Which countries does it cover?</summary>
+              <p>106<!-- count:countries --> countries and regions, with 262<!-- count:documents --> documents in all. When you first open the app it asks for your region, and the dropdown above the document list switches it at any time. If yours is missing, type its size as a custom size and save it as a template. The catalogue is a set of JSON files in the repository, so a missing document is easy to add too (the README explains how).</p>
+            </details>
+            <details>
+              <summary>Is there a phone app?</summary>
+              <p>No. ID Card Printer is a desktop app for macOS, Windows and Linux.</p>
+            </details>
+            <details>
+              <summary>Is it free?</summary>
+              <p>Yes. Free to download and use, with no account and no ads.</p>
+            </details>
+            <details>
+              <summary>Windows or macOS warned me when I opened the app. Is that normal?</summary>
+              <p>Yes, for now. The installers are not signed with a paid developer certificate yet. The notes under each download explain how to open the app anyway.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================== source -->
+      <section class="section section-alt" id="source">
+        <div class="wrap source-grid">
+          <div>
+            <p class="kicker">Source</p>
+            <h2>Build it yourself</h2>
+            <p class="lede">The whole app is in one repository: the web app in <code>client/src</code>, the desktop shell in <code>src-tauri</code>, and the document catalogue in <code>client/src/config</code>.</p>
+            <p class="dl-foot">
+              Needs Node 20 or later. The desktop build also needs Rust and, on Linux, the WebKitGTK 4.1 development
+              packages. The <a href="https://github.com/sarathkcm/id-card-printer#readme">README</a> has the details,
+              including how to add a document size or a language.
+            </p>
+          </div>
+          <pre class="code"><code>git clone https://github.com/sarathkcm/id-card-printer.git
+cd id-card-printer
+npm install
+npm run dev          <span class="c"># web app on http://localhost:5173</span>
+npm run desktop:dev  <span class="c"># desktop window (needs Rust)</span></code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <img src="assets/icon.png" width="34" height="34" alt="" />
+          <div>
+            <strong>ID Card Printer</strong>
+            <p>Free. No account, no ads, no tracking.</p>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://github.com/sarathkcm/id-card-printer">GitHub</a>
+          <a href="https://github.com/sarathkcm/id-card-printer/releases">Releases</a>
+          <a href="https://github.com/sarathkcm/id-card-printer/issues">Report an issue</a>
+          <a href="https://github.com/sarathkcm/id-card-printer#readme">README</a>
+        </nav>
+        <p class="footer-small">Built by <a href="https://github.com/sarathkcm">Sarath KCM</a>. This page uses no cookies, analytics or third-party scripts.</p>
+      </div>
+    </footer>
+
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>

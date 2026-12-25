@@ -2,11 +2,22 @@
   "name": "id-card-printer",
   "version": "1.0.0",
   "private": true,
-  "description": "Offline PWA to print scanned ID documents at exact physical dimensions",
+  "description": "Print paper copies of scanned ID cards and documents at their exact physical size. Works offline; nothing is uploaded.",
+  "author": "Sarath KCM",
+  "homepage": "https://sarathkcm.github.io/id-card-printer/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarathkcm/id-card-printer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sarathkcm/id-card-printer/issues"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -p client/tsconfig.json --noEmit && vite build",
     "typecheck": "tsc -p client/tsconfig.json --noEmit",
+    "validate:catalogue": "node scripts/validate-catalogue.mjs",
+    "sync:copy": "node scripts/sync-copy.mjs",
     "preview": "vite preview",
     "desktop:dev": "tauri dev",
     "desktop:build": "tauri build",
@@ -16,7 +27,6 @@
     "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-dialog": "^2.9.0",
     "@tauri-apps/plugin-fs": "^2.8.0",
-    "idb": "^8.0.0",
     "jspdf": "^2.5.1",
     "lucide-react": "^0.344.0",
     "pdfjs-dist": "^4.0.379",
